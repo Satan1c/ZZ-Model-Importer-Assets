@@ -1,0 +1,50 @@
+[
+    {
+        "component_name": "",
+        "root_vs": "",
+        "draw_vb": "6a169988",
+        "position_vb": "6a169988",
+        "blend_vb": "",
+        "texcoord_vb": "",
+        "ib": "f3fca1eb",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            7434
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "7ac1285f"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "6b8b1fdd"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "6b3c36d6"
+                ]
+            ]
+        ],
+        "textures": {
+            "7ac1285f": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "6b8b1fdd": {
+                "format": "BC7_UNORM"
+            },
+            "6b3c36d6": {
+                "format": "BC7_UNORM"
+            }
+        }
+    }
+]

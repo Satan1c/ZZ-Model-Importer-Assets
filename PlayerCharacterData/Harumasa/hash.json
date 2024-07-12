@@ -1,0 +1,170 @@
+[
+    {
+        "component_name": "Hair",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "fa851c10",
+        "position_vb": "f5727f53",
+        "blend_vb": "52787e7d",
+        "texcoord_vb": "9879fba3",
+        "ib": "f51a89c1",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            16092
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "50e77d0b"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "81c16e31"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "d4838b9d"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "46d9c681"
+                ]
+            ]
+        ],
+        "textures": {
+            "50e77d0b": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "81c16e31": {
+                "format": "BC7_UNORM"
+            },
+            "d4838b9d": {
+                "format": "BC6H_UF16"
+            },
+            "46d9c681": {
+                "format": "BC6H_UF16"
+            }
+        }
+    },
+    {
+        "component_name": "Legs",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "7fdd2495",
+        "position_vb": "5991a6b6",
+        "blend_vb": "f58e77a5",
+        "texcoord_vb": "9d044bbd",
+        "ib": "aa7ba2dc",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            13962
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "a23bf5dc"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "2a90d0c3"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "4b4d0ff6"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "ba8e396b"
+                ]
+            ]
+        ],
+        "textures": {
+            "a23bf5dc": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "2a90d0c3": {
+                "format": "BC7_UNORM"
+            },
+            "4b4d0ff6": {
+                "format": "BC7_UNORM"
+            },
+            "ba8e396b": {
+                "format": "BC6H_UF16"
+            }
+        }
+    },
+    {
+        "component_name": "Body",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "cafffd37",
+        "position_vb": "3fa41462",
+        "blend_vb": "230371c1",
+        "texcoord_vb": "8c561c8c",
+        "ib": "78bea30d",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            34791
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "56db869e"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "2dd81954"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "cc51476a"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "cd1e0187"
+                ]
+            ]
+        ],
+        "textures": {
+            "56db869e": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "2dd81954": {
+                "format": "BC7_UNORM"
+            },
+            "cc51476a": {
+                "format": "BC7_UNORM"
+            },
+            "cd1e0187": {
+                "format": "BC7_UNORM"
+            }
+        }
+    }
+]

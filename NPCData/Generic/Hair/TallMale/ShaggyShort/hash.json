@@ -1,0 +1,58 @@
+[
+    {
+        "component_name": "Hair",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "0d7e7753",
+        "position_vb": "e43052a7",
+        "blend_vb": "5029e939",
+        "texcoord_vb": "762466e1",
+        "ib": "902c7741",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            4698
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "423abf1d"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "b54daeec"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "6ebca6fd"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "2899edd0"
+                ]
+            ]
+        ],
+        "textures": {
+            "423abf1d": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "b54daeec": {
+                "format": "BC7_UNORM"
+            },
+            "6ebca6fd": {
+                "format": "BC6H_UF16"
+            },
+            "2899edd0": {
+                "format": "BC6H_UF16"
+            }
+        }
+    }
+]

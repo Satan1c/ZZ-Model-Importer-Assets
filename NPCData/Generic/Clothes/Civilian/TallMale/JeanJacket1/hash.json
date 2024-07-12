@@ -1,0 +1,115 @@
+[
+    {
+        "component_name": "Body",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "0dc4db95",
+        "position_vb": "8bbe9cf3",
+        "blend_vb": "51c48526",
+        "texcoord_vb": "5f21b772",
+        "ib": "97730c2f",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            7986
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "4546ced4"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "f203335b"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "dff521e2"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "77ed00ad"
+                ]
+            ]
+        ],
+        "textures": {
+            "4546ced4": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "f203335b": {
+                "format": "BC7_UNORM"
+            },
+            "dff521e2": {
+                "dhash": "ffff00000000ffff",
+                "format": "BC6H_UF16"
+            },
+            "77ed00ad": {
+                "format": "BC6H_UF16"
+            }
+        }
+    },
+    {
+        "component_name": "Clothes",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "3567b503",
+        "position_vb": "2167ca1a",
+        "blend_vb": "c7cb1385",
+        "texcoord_vb": "34c271e6",
+        "ib": "423236fc",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            9798
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "dd524231"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "0573d2e8"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "56dadfce"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "4966f151"
+                ]
+            ]
+        ],
+        "textures": {
+            "dd524231": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "0573d2e8": {
+                "format": "BC7_UNORM"
+            },
+            "56dadfce": {
+                "format": "BC6H_UF16"
+            },
+            "4966f151": {
+                "format": "BC7_UNORM"
+            }
+        }
+    }
+]

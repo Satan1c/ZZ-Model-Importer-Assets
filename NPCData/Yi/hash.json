@@ -1,0 +1,127 @@
+[
+    {
+        "component_name": "Body",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "0b68c7aa",
+        "position_vb": "f9d687ce",
+        "blend_vb": "1e7c0eb2",
+        "texcoord_vb": "3bed2e12",
+        "ib": "6b2a3099",
+        "object_indexes": [
+            0,
+            18510
+        ],
+        "object_index_counts": [
+            18510,
+            36282
+        ],
+        "object_classifications": [
+            "A",
+            "B"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "cb64d329"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "73d6fd4c"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "972fd91c"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "0bb3dc53"
+                ]
+            ],
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "58744f7c"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "affa2a17"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "f6bf4809"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "37879b26"
+                ]
+            ]
+        ],
+        "textures": {
+            "cb64d329": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "73d6fd4c": {
+                "format": "BC6H_UF16"
+            },
+            "972fd91c": {
+                "format": "BC7_UNORM"
+            },
+            "0bb3dc53": {
+                "format": "BC7_UNORM"
+            },
+            "58744f7c": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "affa2a17": {
+                "format": "BC7_UNORM"
+            },
+            "f6bf4809": {
+                "format": "BC7_UNORM"
+            },
+            "37879b26": {
+                "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Screen",
+        "root_vs": "9684c4091fc9e35a",
+        "draw_vb": "63552833",
+        "position_vb": "e54c3a93",
+        "blend_vb": "b8f29b7c",
+        "texcoord_vb": "688b6ec7",
+        "ib": "6643ad4b",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            192
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "d864c74c"
+                ]
+            ]
+        ],
+        "textures": {
+            "d864c74c": {
+                "format": "BC7_UNORM_SRGB"
+            }
+        }
+    }
+]

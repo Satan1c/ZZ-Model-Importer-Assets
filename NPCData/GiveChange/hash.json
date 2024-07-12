@@ -1,0 +1,58 @@
+[
+    {
+        "component_name": "Body",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "9aa0a66c",
+        "position_vb": "156d7916",
+        "blend_vb": "da861efa",
+        "texcoord_vb": "4db4231d",
+        "ib": "f240b078",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            18240
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "98e171e3"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "22b277b5"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "e0677c3a"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "ebad3968"
+                ]
+            ]
+        ],
+        "textures": {
+            "98e171e3": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "22b277b5": {
+                "format": "BC7_UNORM"
+            },
+            "e0677c3a": {
+                "format": "BC6H_UF16"
+            },
+            "ebad3968": {
+                "format": "BC6H_UF16"
+            }
+        }
+    }
+]

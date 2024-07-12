@@ -1,0 +1,170 @@
+[
+    {
+        "component_name": "Hair",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "d345e472",
+        "position_vb": "7e7eee0d",
+        "blend_vb": "8d999156",
+        "texcoord_vb": "2cf242f4",
+        "ib": "5a839fb2",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            10329
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "60526444"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "929aca42"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "23b4c60d"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "4a68ef99"
+                ]
+            ]
+        ],
+        "textures": {
+            "60526444": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "929aca42": {
+                "format": "BC6H_UF16"
+            },
+            "23b4c60d": {
+                "format": "BC6H_UF16"
+            },
+            "4a68ef99": {
+                "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Body",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "2eb162ef",
+        "position_vb": "5dc40184",
+        "blend_vb": "aa71e514",
+        "texcoord_vb": "4c6b7bda",
+        "ib": "e74620b5",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            48114
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "af9d845a"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "75e05cdc"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "50a0faea"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "289f4c58"
+                ]
+            ]
+        ],
+        "textures": {
+            "af9d845a": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "75e05cdc": {
+                "format": "BC6H_UF16"
+            },
+            "50a0faea": {
+                "format": "BC6H_UF16"
+            },
+            "289f4c58": {
+                "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Bear",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "1a7ee1b5",
+        "position_vb": "4e1c9e44",
+        "blend_vb": "6ffea6f6",
+        "texcoord_vb": "21987873",
+        "ib": "5f803336",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            5826
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "af9d845a"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "75e05cdc"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "50a0faea"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "289f4c58"
+                ]
+            ]
+        ],
+        "textures": {
+            "af9d845a": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "75e05cdc": {
+                "format": "BC6H_UF16"
+            },
+            "50a0faea": {
+                "format": "BC6H_UF16"
+            },
+            "289f4c58": {
+                "format": "BC7_UNORM"
+            }
+        }
+    }
+]

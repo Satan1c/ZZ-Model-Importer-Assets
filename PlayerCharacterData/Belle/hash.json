@@ -1,0 +1,114 @@
+[
+    {
+        "component_name": "Hair",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "142ddbbc",
+        "position_vb": "a9673001",
+        "blend_vb": "cc32660c",
+        "texcoord_vb": "11e38ebb",
+        "ib": "bea4a483",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            34923
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "1ce58567"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "f1ee2105"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "24c47ca5"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "89b147ff"
+                ]
+            ]
+        ],
+        "textures": {
+            "1ce58567": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "f1ee2105": {
+                "format": "BC6H_UF16"
+            },
+            "24c47ca5": {
+                "format": "BC7_UNORM"
+            },
+            "89b147ff": {
+                "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Body",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "ac1c8f80",
+        "position_vb": "d2844c01",
+        "blend_vb": "d7ca821f",
+        "texcoord_vb": "caf95576",
+        "ib": "1817f3ca",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            31275
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "d2960560"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "bf286c84"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "33f28c6d"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "f04f7ab9"
+                ]
+            ]
+        ],
+        "textures": {
+            "d2960560": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "bf286c84": {
+                "format": "BC7_UNORM"
+            },
+            "33f28c6d": {
+                "format": "BC7_UNORM"
+            },
+            "f04f7ab9": {
+                "format": "BC7_UNORM"
+            }
+        }
+    }
+]
