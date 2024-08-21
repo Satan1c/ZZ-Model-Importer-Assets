@@ -24,6 +24,11 @@
                     "571aa398"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "b216f758"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "ee06579e"
@@ -32,11 +37,6 @@
                     "MaterialMap",
                     ".dds",
                     "24caeb1f"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "b216f758"
                 ]
             ]
         ],
@@ -44,14 +44,14 @@
             "571aa398": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "b216f758": {
+                "format": "BC7_UNORM"
+            },
             "ee06579e": {
                 "format": "BC6H_UF16"
             },
             "24caeb1f": {
                 "format": "BC6H_UF16"
-            },
-            "b216f758": {
-                "format": "BC7_UNORM"
             }
         }
     },
@@ -80,6 +80,11 @@
                     "00abcf22"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "1b4ad5b7"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "17cf1b74"
@@ -88,11 +93,6 @@
                     "MaterialMap",
                     ".dds",
                     "0238b0ff"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "1b4ad5b7"
                 ]
             ]
         ],
@@ -100,14 +100,14 @@
             "00abcf22": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "1b4ad5b7": {
+                "format": "BC7_UNORM"
+            },
             "17cf1b74": {
                 "format": "BC6H_UF16"
             },
             "0238b0ff": {
                 "format": "BC6H_UF16"
-            },
-            "1b4ad5b7": {
-                "format": "BC7_UNORM"
             }
         }
     },
@@ -136,6 +136,11 @@
                     "d4b15508"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "d7517d0e"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "886a664a"
@@ -144,11 +149,6 @@
                     "MaterialMap",
                     ".dds",
                     "d36a2f7a"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "d7517d0e"
                 ]
             ]
         ],
@@ -156,13 +156,13 @@
             "d4b15508": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "d7517d0e": {
+                "format": "BC7_UNORM"
+            },
             "886a664a": {
                 "format": "BC6H_UF16"
             },
             "d36a2f7a": {
-                "format": "BC7_UNORM"
-            },
-            "d7517d0e": {
                 "format": "BC7_UNORM"
             }
         }

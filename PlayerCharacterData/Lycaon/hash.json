@@ -24,6 +24,11 @@
                     "61aaace5"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "5817e801"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "3d6eb388"
@@ -32,11 +37,6 @@
                     "MaterialMap",
                     ".dds",
                     "02bfcc69"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "5817e801"
                 ]
             ]
         ],
@@ -44,13 +44,13 @@
             "61aaace5": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "5817e801": {
+                "format": "BC7_UNORM"
+            },
             "3d6eb388": {
                 "format": "BC6H_UF16"
             },
             "02bfcc69": {
-                "format": "BC7_UNORM"
-            },
-            "5817e801": {
                 "format": "BC7_UNORM"
             }
         }
@@ -80,6 +80,11 @@
                     "7169ec86"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "c8fd1702"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "565aa8be"
@@ -88,11 +93,6 @@
                     "MaterialMap",
                     ".dds",
                     "5a321eae"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "c8fd1702"
                 ]
             ]
         ],
@@ -100,13 +100,13 @@
             "7169ec86": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "c8fd1702": {
+                "format": "BC7_UNORM"
+            },
             "565aa8be": {
                 "format": "BC6H_UF16"
             },
             "5a321eae": {
-                "format": "BC7_UNORM"
-            },
-            "c8fd1702": {
                 "format": "BC7_UNORM"
             }
         }
@@ -136,6 +136,11 @@
                     "d947066b"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "72f53876"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "072e6786"
@@ -144,11 +149,6 @@
                     "MaterialMap",
                     ".dds",
                     "4a4ea6dc"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "72f53876"
                 ]
             ]
         ],
@@ -156,14 +156,14 @@
             "d947066b": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "72f53876": {
+                "format": "BC7_UNORM"
+            },
             "072e6786": {
                 "format": "BC6H_UF16"
             },
             "4a4ea6dc": {
                 "format": "BC6H_UF16"
-            },
-            "72f53876": {
-                "format": "BC7_UNORM"
             }
         }
     },
@@ -192,6 +192,11 @@
                     "61aaace5"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "5817e801"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "3d6eb388"
@@ -200,11 +205,6 @@
                     "MaterialMap",
                     ".dds",
                     "02bfcc69"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "5817e801"
                 ]
             ]
         ],
@@ -212,13 +212,13 @@
             "61aaace5": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "5817e801": {
+                "format": "BC7_UNORM"
+            },
             "3d6eb388": {
                 "format": "BC6H_UF16"
             },
             "02bfcc69": {
-                "format": "BC7_UNORM"
-            },
-            "5817e801": {
                 "format": "BC7_UNORM"
             }
         }

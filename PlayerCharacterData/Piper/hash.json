@@ -5,7 +5,7 @@
         "draw_vb": "da8a2564",
         "position_vb": "c4619559",
         "blend_vb": "64697011",
-        "texcoord_vb": "8b6b17f8",
+        "texcoord_vb": "fd1b9c29",
         "ib": "940454ef",
         "object_indexes": [
             0
@@ -24,6 +24,11 @@
                     "69ed4d11"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "7ca957d8"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "79953d32"
@@ -32,11 +37,6 @@
                     "MaterialMap",
                     ".dds",
                     "b3034dff"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "7ca957d8"
                 ]
             ]
         ],
@@ -44,13 +44,13 @@
             "69ed4d11": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "7ca957d8": {
+                "format": "BC7_UNORM"
+            },
             "79953d32": {
                 "format": "BC6H_UF16"
             },
             "b3034dff": {
-                "format": "BC7_UNORM"
-            },
-            "7ca957d8": {
                 "format": "BC7_UNORM"
             }
         }
@@ -80,6 +80,11 @@
                     "b4b74e7e"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "51f1ec36"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "9cc2aaa0"
@@ -88,11 +93,6 @@
                     "MaterialMap",
                     ".dds",
                     "7fdee30d"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "51f1ec36"
                 ]
             ]
         ],
@@ -100,13 +100,13 @@
             "b4b74e7e": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "51f1ec36": {
+                "format": "BC7_UNORM"
+            },
             "9cc2aaa0": {
                 "format": "BC6H_UF16"
             },
             "7fdee30d": {
-                "format": "BC7_UNORM"
-            },
-            "51f1ec36": {
                 "format": "BC7_UNORM"
             }
         }

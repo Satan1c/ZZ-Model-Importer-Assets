@@ -5,7 +5,7 @@
         "draw_vb": "9e96a54f",
         "position_vb": "1126fd58",
         "blend_vb": "1bed412f",
-        "texcoord_vb": "89d903ba",
+        "texcoord_vb": "d21f32ad",
         "ib": "89299f56",
         "object_indexes": [
             0,
@@ -27,6 +27,11 @@
                     "a87d2822"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "846fab9a"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "8eddd041"
@@ -35,11 +40,6 @@
                     "MaterialMap",
                     ".dds",
                     "3a38f6f9"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "846fab9a"
                 ]
             ],
             [
@@ -49,6 +49,11 @@
                     "a87d2822"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "846fab9a"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "8eddd041"
@@ -57,11 +62,6 @@
                     "MaterialMap",
                     ".dds",
                     "3a38f6f9"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "846fab9a"
                 ]
             ]
         ],
@@ -69,14 +69,14 @@
             "a87d2822": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "846fab9a": {
+                "format": "BC7_UNORM"
+            },
             "8eddd041": {
                 "format": "BC6H_UF16"
             },
             "3a38f6f9": {
                 "format": "BC6H_UF16"
-            },
-            "846fab9a": {
-                "format": "BC7_UNORM"
             }
         }
     },
@@ -108,6 +108,11 @@
                     "6d6ac4f4"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "1e794b69"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "993fe3e1"
@@ -116,11 +121,6 @@
                     "MaterialMap",
                     ".dds",
                     "e8345f2c"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "1e794b69"
                 ]
             ],
             [
@@ -128,6 +128,11 @@
                     "Diffuse",
                     ".dds",
                     "210b3ebf"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "06cb1413"
                 ],
                 [
                     "LightMap",
@@ -138,11 +143,6 @@
                     "MaterialMap",
                     ".dds",
                     "f176398a"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "06cb1413"
                 ]
             ]
         ],
@@ -150,25 +150,25 @@
             "6d6ac4f4": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "1e794b69": {
+                "format": "BC7_UNORM"
+            },
             "993fe3e1": {
                 "format": "BC6H_UF16"
             },
             "e8345f2c": {
                 "format": "BC7_UNORM"
             },
-            "1e794b69": {
-                "format": "BC7_UNORM"
-            },
             "210b3ebf": {
                 "format": "BC7_UNORM_SRGB"
+            },
+            "06cb1413": {
+                "format": "BC7_UNORM"
             },
             "08082f5f": {
                 "format": "BC7_UNORM"
             },
             "f176398a": {
-                "format": "BC7_UNORM"
-            },
-            "06cb1413": {
                 "format": "BC7_UNORM"
             }
         }

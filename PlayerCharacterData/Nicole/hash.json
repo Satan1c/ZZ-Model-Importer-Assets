@@ -32,11 +32,6 @@
                     "LightMap",
                     ".dds",
                     "1dfd9e16"
-                ],
-                [
-                    "MaterialMap",
-                    ".dds",
-                    "239d5744"
                 ]
             ]
         ],
@@ -48,9 +43,6 @@
                 "format": "BC7_UNORM"
             },
             "1dfd9e16": {
-                "format": "BC6H_UF16"
-            },
-            "239d5744": {
                 "format": "BC6H_UF16"
             }
         }
@@ -83,6 +75,11 @@
                     "f86ffe2c"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "8cf23419"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "80855e0f"
@@ -91,11 +88,6 @@
                     "MaterialMap",
                     ".dds",
                     "95cabef3"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "8cf23419"
                 ]
             ],
             [
@@ -105,6 +97,11 @@
                     "f86ffe2c"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "8cf23419"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "80855e0f"
@@ -113,11 +110,6 @@
                     "MaterialMap",
                     ".dds",
                     "95cabef3"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "8cf23419"
                 ]
             ]
         ],
@@ -125,13 +117,13 @@
             "f86ffe2c": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "8cf23419": {
+                "format": "BC7_UNORM"
+            },
             "80855e0f": {
                 "format": "BC7_UNORM"
             },
             "95cabef3": {
-                "format": "BC7_UNORM"
-            },
-            "8cf23419": {
                 "format": "BC7_UNORM"
             }
         }
@@ -161,6 +153,11 @@
                     "f86ffe2c"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "8cf23419"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "80855e0f"
@@ -169,11 +166,6 @@
                     "MaterialMap",
                     ".dds",
                     "95cabef3"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "8cf23419"
                 ]
             ]
         ],
@@ -181,13 +173,13 @@
             "f86ffe2c": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "8cf23419": {
+                "format": "BC7_UNORM"
+            },
             "80855e0f": {
                 "format": "BC7_UNORM"
             },
             "95cabef3": {
-                "format": "BC7_UNORM"
-            },
-            "8cf23419": {
                 "format": "BC7_UNORM"
             }
         }

@@ -24,6 +24,11 @@
                     "eb5d9d1c"
                 ],
                 [
+                    "NormalMap",
+                    ".dds",
+                    "83ac7993"
+                ],
+                [
                     "LightMap",
                     ".dds",
                     "1145d2b8"
@@ -32,11 +37,6 @@
                     "MaterialMap",
                     ".dds",
                     "82153e28"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "83ac7993"
                 ]
             ]
         ],
@@ -44,13 +44,13 @@
             "eb5d9d1c": {
                 "format": "BC7_UNORM_SRGB"
             },
+            "83ac7993": {
+                "format": "BC7_UNORM"
+            },
             "1145d2b8": {
                 "format": "BC7_UNORM"
             },
             "82153e28": {
-                "format": "BC7_UNORM"
-            },
-            "83ac7993": {
                 "format": "BC7_UNORM"
             }
         }
@@ -80,11 +80,6 @@
                     "bf44bf67"
                 ],
                 [
-                    "MaterialMap",
-                    ".dds",
-                    "ed47722f"
-                ],
-                [
                     "NormalMap",
                     ".dds",
                     "97637a8f"
@@ -93,6 +88,11 @@
                     "LightMap",
                     ".dds",
                     "95f4e9c8"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "ed47722f"
                 ]
             ]
         ],
@@ -100,13 +100,13 @@
             "bf44bf67": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "ed47722f": {
-                "format": "BC7_UNORM"
-            },
             "97637a8f": {
                 "format": "BC7_UNORM"
             },
             "95f4e9c8": {
+                "format": "BC7_UNORM"
+            },
+            "ed47722f": {
                 "format": "BC7_UNORM"
             }
         }
