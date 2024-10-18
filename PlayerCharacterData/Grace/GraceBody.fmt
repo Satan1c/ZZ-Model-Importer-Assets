@@ -1,16 +1,16 @@
 byte offset: 0
 first index: 0
-index count: 42885
+index count: 42927
 topology: trianglelist
 format: DXGI_FORMAT_R16_UINT
 byte offset: 0
-first index: 42885
+first index: 42927
 index count: 3312
 topology: trianglelist
 format: DXGI_FORMAT_R16_UINT
 stride: 96
 first vertex: 0
-vertex count: 12303
+vertex count: 12320
 topology: trianglelist
 element[0]:
   SemanticName: POSITION

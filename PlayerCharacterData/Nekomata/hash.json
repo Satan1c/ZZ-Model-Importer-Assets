@@ -85,10 +85,10 @@
                 "format": "BC7_UNORM"
             },
             "fc53fc6f": {
-                "format": "BC7_UNORM"
+                "format": "BC6H_UF16"
             },
             "b3286755": {
-                "format": "BC6H_UF16"
+                "format": "BC7_UNORM"
             }
         }
     },
