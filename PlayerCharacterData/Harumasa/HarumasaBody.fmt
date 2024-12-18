@@ -64,7 +64,7 @@ element[6]:
   InputSlotClass: per-vertex
   InstanceDataStepRate: 0
 element[7]:
-  SemanticName: COLOR
+  SemanticName: TEXCOORD
   SemanticIndex: 1
   Format: R32G32_FLOAT
   InputSlot: 0
@@ -73,7 +73,7 @@ element[7]:
   InstanceDataStepRate: 0
 element[8]:
   SemanticName: TEXCOORD
-  SemanticIndex: 1
+  SemanticIndex: 2
   Format: R16G16_FLOAT
   InputSlot: 0
   AlignedByteOffset: 88
