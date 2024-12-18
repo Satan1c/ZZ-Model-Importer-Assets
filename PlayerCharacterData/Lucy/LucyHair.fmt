@@ -1,6 +1,11 @@
 byte offset: 0
 first index: 0
-index count: 9933
+index count: 5253
+topology: trianglelist
+format: DXGI_FORMAT_R16_UINT
+byte offset: 0
+first index: 5253
+index count: 4680
 topology: trianglelist
 format: DXGI_FORMAT_R16_UINT
 stride: 100
