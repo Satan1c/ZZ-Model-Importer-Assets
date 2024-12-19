@@ -24,8 +24,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".dds",
-                    "799eb07d"
+                    ".jpg",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -46,8 +46,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".dds",
-                    "ecaef71c"
+                    ".jpg",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -67,7 +67,7 @@
         "root_vs": "e8425f64cfb887cd",
         "draw_vb": "0c01e6a5",
         "position_vb": "eaad1408",
-        "blend_vb": "d73bc96f",
+        "blend_vb": "d27d0e6b",
         "texcoord_vb": "f589a51f",
         "ib": "26a487ff",
         "object_indexes": [
@@ -85,8 +85,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".dds",
-                    "ecaef71c"
+                    ".jpg",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -124,8 +124,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".dds",
-                    "ecaef71c"
+                    ".jpg",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
