@@ -28,8 +28,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".dds",
-                    "799eb07d"
+                    ".jpg",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -50,8 +50,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".dds",
-                    "ecaef71c"
+                    ".jpg",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -69,9 +69,7 @@
             "25f3ae9b": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "799eb07d": {
-                "format": "BC7_UNORM"
-            },
+            "ebac056e": {},
             "548c7f7d": {
                 "format": "BC6H_UF16"
             },
@@ -80,9 +78,6 @@
             },
             "207b8e63": {
                 "format": "BC7_UNORM_SRGB"
-            },
-            "ecaef71c": {
-                "format": "BC7_UNORM"
             },
             "fc53fc6f": {
                 "format": "BC6H_UF16"
@@ -97,7 +92,7 @@
         "root_vs": "e8425f64cfb887cd",
         "draw_vb": "0c01e6a5",
         "position_vb": "eaad1408",
-        "blend_vb": "d73bc96f",
+        "blend_vb": "d27d0e6b",
         "texcoord_vb": "f589a51f",
         "ib": "26a487ff",
         "object_indexes": [
@@ -118,8 +113,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".dds",
-                    "ecaef71c"
+                    ".jpg",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -137,9 +132,7 @@
             "207b8e63": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "ecaef71c": {
-                "format": "BC7_UNORM"
-            },
+            "ebac056e": {},
             "fc53fc6f": {
                 "format": "BC6H_UF16"
             },
@@ -174,8 +167,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".dds",
-                    "ecaef71c"
+                    ".jpg",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -193,9 +186,7 @@
             "207b8e63": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "ecaef71c": {
-                "format": "BC7_UNORM"
-            },
+            "ebac056e": {},
             "fc53fc6f": {
                 "format": "BC6H_UF16"
             },

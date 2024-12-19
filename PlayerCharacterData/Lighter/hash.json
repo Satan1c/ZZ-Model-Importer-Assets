@@ -19,14 +19,14 @@
         "texture_hashes": [
             [
                 [
-                    "NormalMap",
-                    ".dds",
-                    "d9a12c0a"
-                ],
-                [
                     "Diffuse",
                     ".dds",
                     "c5d60a1d"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "8185d650"
                 ],
                 [
                     "LightMap",
@@ -41,11 +41,12 @@
             ]
         ],
         "textures": {
-            "d9a12c0a": {
-                "format": "BC1_UNORM"
-            },
             "c5d60a1d": {
                 "format": "BC7_UNORM_SRGB"
+            },
+            "8185d650": {
+                "dhash": "a8eea69161ab246a",
+                "format": "R8G8B8A8_UNORM"
             },
             "6d3f91bc": {
                 "format": "BC7_UNORM"
@@ -59,9 +60,9 @@
         "component_name": "Body",
         "root_vs": "e8425f64cfb887cd",
         "draw_vb": "84ed822e",
-        "position_vb": "0baec6b7",
+        "position_vb": "5e461440",
         "blend_vb": "da216bb6",
-        "texcoord_vb": "710bca71",
+        "texcoord_vb": "25ad7289",
         "ib": "8899e0fd",
         "object_indexes": [
             0
@@ -75,14 +76,14 @@
         "texture_hashes": [
             [
                 [
-                    "NormalMap",
-                    ".dds",
-                    "d9a12c0a"
-                ],
-                [
                     "Diffuse",
                     ".dds",
                     "5ed96bf2"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "192dda90"
                 ],
                 [
                     "LightMap",
@@ -97,11 +98,12 @@
             ]
         ],
         "textures": {
-            "d9a12c0a": {
-                "format": "BC1_UNORM"
-            },
             "5ed96bf2": {
                 "format": "BC7_UNORM_SRGB"
+            },
+            "192dda90": {
+                "dhash": "e6a9ca54acc5526a",
+                "format": "R8G8B8A8_UNORM"
             },
             "da6f4dc0": {
                 "format": "BC7_UNORM"
@@ -134,14 +136,14 @@
         "texture_hashes": [
             [
                 [
-                    "NormalMap",
-                    ".dds",
-                    "d9a12c0a"
-                ],
-                [
                     "Diffuse",
                     ".dds",
                     "5ed96bf2"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "192dda90"
                 ],
                 [
                     "LightMap",
@@ -156,14 +158,14 @@
             ],
             [
                 [
-                    "NormalMap",
-                    ".dds",
-                    "d9a12c0a"
-                ],
-                [
                     "Diffuse",
                     ".dds",
                     "5ed96bf2"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "192dda90"
                 ],
                 [
                     "LightMap",
@@ -178,17 +180,50 @@
             ]
         ],
         "textures": {
-            "d9a12c0a": {
-                "format": "BC1_UNORM"
-            },
             "5ed96bf2": {
                 "format": "BC7_UNORM_SRGB"
+            },
+            "192dda90": {
+                "dhash": "e6a9ca54acc5526a",
+                "format": "R8G8B8A8_UNORM"
             },
             "da6f4dc0": {
                 "format": "BC7_UNORM"
             },
             "94aebd7e": {
                 "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "af14829b",
+        "ib": "dcc7bb78",
+        "object_indexes": [
+            0,
+            8364
+        ],
+        "object_classifications": [
+            "A",
+            "B"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "4524e91a"
+                ]
+            ],
+            []
+        ],
+        "textures": {
+            "4524e91a": {
+                "format": "BC7_UNORM_SRGB"
             }
         }
     }

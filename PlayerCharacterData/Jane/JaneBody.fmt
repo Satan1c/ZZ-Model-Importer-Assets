@@ -3,9 +3,9 @@ first index: 0
 index count: 40842
 topology: trianglelist
 format: DXGI_FORMAT_R16_UINT
-stride: 96
+stride: 104
 first vertex: 0
-vertex count: 10931
+vertex count: 11002
 topology: trianglelist
 element[0]:
   SemanticName: POSITION
@@ -85,5 +85,21 @@ element[9]:
   Format: R16G16_FLOAT
   InputSlot: 0
   AlignedByteOffset: 92
+  InputSlotClass: per-vertex
+  InstanceDataStepRate: 0
+element[10]:
+  SemanticName: TEXCOORD
+  SemanticIndex: 4
+  Format: R16G16_FLOAT
+  InputSlot: 0
+  AlignedByteOffset: 96
+  InputSlotClass: per-vertex
+  InstanceDataStepRate: 0
+element[11]:
+  SemanticName: TEXCOORD
+  SemanticIndex: 5
+  Format: R16G16_FLOAT
+  InputSlot: 0
+  AlignedByteOffset: 100
   InputSlotClass: per-vertex
   InstanceDataStepRate: 0

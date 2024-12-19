@@ -2,11 +2,11 @@
     {
         "component_name": "Hair",
         "root_vs": "e8425f64cfb887cd",
-        "draw_vb": "5721e4e7",
-        "position_vb": "24323bf9",
-        "blend_vb": "0a10c747",
-        "texcoord_vb": "257a90d6",
-        "ib": "7b16a708",
+        "draw_vb": "2d06e785",
+        "position_vb": "e7a3b7dc",
+        "blend_vb": "8721477f",
+        "texcoord_vb": "acec29f8",
+        "ib": "9268a5af",
         "object_indexes": [
             0,
             33780
@@ -29,7 +29,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "4aa12b36"
+                    "bd556e7a"
                 ],
                 [
                     "LightMap",
@@ -51,7 +51,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "4aa12b36"
+                    "bd556e7a"
                 ],
                 [
                     "LightMap",
@@ -69,8 +69,9 @@
             "f7ef1a53": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "4aa12b36": {
-                "format": "BC7_UNORM"
+            "bd556e7a": {
+                "dhash": "a5ae2aaa57ab34a7",
+                "format": "R8G8B8A8_UNORM"
             },
             "9ec4cd4f": {
                 "format": "BC7_UNORM"
@@ -83,11 +84,11 @@
     {
         "component_name": "Body",
         "root_vs": "e8425f64cfb887cd",
-        "draw_vb": "d1aa4b85",
-        "position_vb": "06f9bc49",
-        "blend_vb": "9727a184",
-        "texcoord_vb": "8b85c03e",
-        "ib": "e2c0144e",
+        "draw_vb": "0e1c6740",
+        "position_vb": "10050266",
+        "blend_vb": "e27f398e",
+        "texcoord_vb": "949549de",
+        "ib": "ba4255a5",
         "object_indexes": [
             0
         ],
@@ -107,7 +108,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "0165f71c"
+                    "3b39827b"
                 ],
                 [
                     "LightMap",
@@ -125,14 +126,55 @@
             "d1f56c7d": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "0165f71c": {
-                "format": "BC7_UNORM"
+            "3b39827b": {
+                "dhash": "6f55713aa228a5a9",
+                "format": "R8G8B8A8_UNORM"
             },
             "3087f82a": {
                 "format": "BC7_UNORM"
             },
             "99eae42e": {
                 "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "9f2f7c53",
+        "ib": "ef86fc9f",
+        "object_indexes": [
+            0,
+            7152,
+            9012
+        ],
+        "object_index_counts": [
+            7152,
+            1860,
+            1062
+        ],
+        "object_classifications": [
+            "A",
+            "B",
+            "C"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "3b75aa2c"
+                ]
+            ],
+            [],
+            []
+        ],
+        "textures": {
+            "3b75aa2c": {
+                "format": "BC7_UNORM_SRGB"
             }
         }
     }

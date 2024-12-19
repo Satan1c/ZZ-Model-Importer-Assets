@@ -5,7 +5,7 @@
         "draw_vb": "da8a2564",
         "position_vb": "c4619559",
         "blend_vb": "64697011",
-        "texcoord_vb": "8b6b17f8",
+        "texcoord_vb": "1c6d41af",
         "ib": "940454ef",
         "object_indexes": [
             0
@@ -25,7 +25,7 @@
                 ],
                 [
                     "NormalMap",
-                    ".jpg",
+                    ".dds",
                     "593a5947"
                 ],
                 [
@@ -44,7 +44,10 @@
             "69ed4d11": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "593a5947": {},
+            "593a5947": {
+                "dhash": "abd6954ed255352f",
+                "format": "R8G8B8A8_UNORM"
+            },
             "79953d32": {
                 "format": "BC6H_UF16"
             },
@@ -79,7 +82,7 @@
                 ],
                 [
                     "NormalMap",
-                    ".jpg",
+                    ".dds",
                     "17d6e212"
                 ],
                 [
@@ -98,7 +101,10 @@
             "fed40302": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "17d6e212": {},
+            "17d6e212": {
+                "dhash": "a1e9f16de8d3b22a",
+                "format": "R8G8B8A8_UNORM"
+            },
             "9cc2aaa0": {
                 "format": "BC6H_UF16"
             },
@@ -135,13 +141,7 @@
                     "3b2eb1d9"
                 ]
             ],
-            [
-                [
-                    "Diffuse",
-                    ".dds",
-                    "3b2eb1d9"
-                ]
-            ]
+            []
         ],
         "textures": {
             "3b2eb1d9": {

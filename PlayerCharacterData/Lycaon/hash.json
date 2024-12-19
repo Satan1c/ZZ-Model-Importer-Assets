@@ -5,7 +5,7 @@
         "draw_vb": "cc59d8d6",
         "position_vb": "31eda4d5",
         "blend_vb": "3ab9a7a4",
-        "texcoord_vb": "395572dc",
+        "texcoord_vb": "b092c043",
         "ib": "060bc1ad",
         "object_indexes": [
             0
@@ -26,12 +26,12 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "5817e801"
+                    "9ad1782a"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "3d6eb388"
+                    "04d061fe"
                 ],
                 [
                     "MaterialMap",
@@ -44,10 +44,11 @@
             "61aaace5": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "5817e801": {
-                "format": "BC7_UNORM"
+            "9ad1782a": {
+                "dhash": "e3a5d35d4bcb4554",
+                "format": "R8G8B8A8_UNORM"
             },
-            "3d6eb388": {
+            "04d061fe": {
                 "format": "BC6H_UF16"
             },
             "02bfcc69": {
@@ -58,16 +59,16 @@
     {
         "component_name": "Body",
         "root_vs": "e8425f64cfb887cd",
-        "draw_vb": "2a340ed5",
-        "position_vb": "b68056b4",
-        "blend_vb": "a485180e",
-        "texcoord_vb": "949e688a",
-        "ib": "25196b7a",
+        "draw_vb": "25418598",
+        "position_vb": "8c7775ae",
+        "blend_vb": "f2d1a929",
+        "texcoord_vb": "b950fda5",
+        "ib": "6749b6e7",
         "object_indexes": [
             0
         ],
         "object_index_counts": [
-            35988
+            33660
         ],
         "object_classifications": [
             "A"
@@ -82,12 +83,12 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "c8fd1702"
+                    "9f43209f"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "565aa8be"
+                    "814db5bf"
                 ],
                 [
                     "MaterialMap",
@@ -100,10 +101,11 @@
             "7169ec86": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "c8fd1702": {
-                "format": "BC7_UNORM"
+            "9f43209f": {
+                "dhash": "276aa7d896f54495",
+                "format": "R8G8B8A8_UNORM"
             },
-            "565aa8be": {
+            "814db5bf": {
                 "format": "BC6H_UF16"
             },
             "5a321eae": {
@@ -138,7 +140,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "72f53876"
+                    "8c1076d2"
                 ],
                 [
                     "LightMap",
@@ -156,8 +158,9 @@
             "d947066b": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "72f53876": {
-                "format": "BC7_UNORM"
+            "8c1076d2": {
+                "dhash": "54b2556649d5594d",
+                "format": "R8G8B8A8_UNORM"
             },
             "072e6786": {
                 "format": "BC6H_UF16"
@@ -194,12 +197,12 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "5817e801"
+                    "9ad1782a"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "3d6eb388"
+                    "04d061fe"
                 ],
                 [
                     "MaterialMap",
@@ -212,14 +215,47 @@
             "61aaace5": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "5817e801": {
-                "format": "BC7_UNORM"
+            "9ad1782a": {
+                "dhash": "e3a5d35d4bcb4554",
+                "format": "R8G8B8A8_UNORM"
             },
-            "3d6eb388": {
+            "04d061fe": {
                 "format": "BC6H_UF16"
             },
             "02bfcc69": {
                 "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "",
+        "ib": "7341e07b",
+        "object_indexes": [
+            0,
+            10170
+        ],
+        "object_classifications": [
+            "A",
+            "B"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "d14f3284"
+                ]
+            ],
+            []
+        ],
+        "textures": {
+            "d14f3284": {
+                "format": "BC7_UNORM_SRGB"
             }
         }
     }
