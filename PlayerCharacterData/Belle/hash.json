@@ -33,7 +33,7 @@
                 [
                     "MaterialMap",
                     ".dds",
-                    "24c47ca5"
+                    "34bdb036"
                 ]
             ]
         ]
@@ -57,7 +57,7 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "d2960560"
+                    "24639b77"
                 ],
                 [
                     "NormalMap",
@@ -67,7 +67,7 @@
                 [
                     "LightMap",
                     ".dds",
-                    "bf286c84"
+                    "7947679c"
                 ],
                 [
                     "MaterialMap",
@@ -75,6 +75,33 @@
                     "33f28c6d"
                 ]
             ]
+        ]
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "36138f65",
+        "texcoord_vb": "1de8fc08",
+        "ib": "9a9780a7",
+        "object_indexes": [
+            0,
+            8532
+        ],
+        "object_classifications": [
+            "A",
+            "B"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "75ec3614"
+                ]
+            ],
+            []
         ]
     }
 ]
