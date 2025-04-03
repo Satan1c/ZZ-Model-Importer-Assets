@@ -26,7 +26,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "8185d650"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -44,7 +44,7 @@
             "c5d60a1d": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "8185d650": {
+            "ebac056e": {
                 "dhash": "a8eea69161ab246a",
                 "format": "R8G8B8A8_UNORM"
             },
@@ -60,9 +60,9 @@
         "component_name": "Body",
         "root_vs": "e8425f64cfb887cd",
         "draw_vb": "84ed822e",
-        "position_vb": "5e461440",
+        "position_vb": "f6bbabb5",
         "blend_vb": "da216bb6",
-        "texcoord_vb": "25ad7289",
+        "texcoord_vb": "e1ae7f38",
         "ib": "8899e0fd",
         "object_indexes": [
             0
@@ -83,7 +83,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "192dda90"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -101,7 +101,7 @@
             "5ed96bf2": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "192dda90": {
+            "ebac056e": {
                 "dhash": "e6a9ca54acc5526a",
                 "format": "R8G8B8A8_UNORM"
             },
@@ -143,7 +143,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "192dda90"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -165,7 +165,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "192dda90"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -183,7 +183,7 @@
             "5ed96bf2": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "192dda90": {
+            "ebac056e": {
                 "dhash": "e6a9ca54acc5526a",
                 "format": "R8G8B8A8_UNORM"
             },

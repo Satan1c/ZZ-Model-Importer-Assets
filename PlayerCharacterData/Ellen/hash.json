@@ -26,7 +26,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "5c622251"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -44,7 +44,7 @@
             "81ccd2e2": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "5c622251": {
+            "ebac056e": {
                 "dhash": "45dd5257b354a934",
                 "format": "R8G8B8A8_UNORM"
             },
@@ -61,7 +61,7 @@
         "root_vs": "e8425f64cfb887cd",
         "draw_vb": "cdce1fc2",
         "position_vb": "b78f3616",
-        "blend_vb": "89589539",
+        "blend_vb": "ed9cb852",
         "texcoord_vb": "5ac6d5ee",
         "ib": "e30fae03",
         "object_indexes": [
@@ -83,7 +83,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "ec2b9e1c"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -101,7 +101,7 @@
             "163e2559": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "ec2b9e1c": {
+            "ebac056e": {
                 "dhash": "519558d2693779b7",
                 "format": "R8G8B8A8_UNORM"
             },
@@ -110,6 +110,42 @@
             },
             "f4487235": {
                 "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "158fa3f3",
+        "ib": "f6ef8f3a",
+        "object_indexes": [
+            0,
+            9336
+        ],
+        "object_index_counts": [
+            9336,
+            1098
+        ],
+        "object_classifications": [
+            "A",
+            "B"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "465a66eb"
+                ]
+            ],
+            []
+        ],
+        "textures": {
+            "465a66eb": {
+                "format": "BC7_UNORM_SRGB"
             }
         }
     }
