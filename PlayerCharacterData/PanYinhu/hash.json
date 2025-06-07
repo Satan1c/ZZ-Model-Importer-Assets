@@ -1,0 +1,208 @@
+[
+    {
+        "component_name": "Body",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "b375f26b",
+        "position_vb": "aba31d2e",
+        "blend_vb": "4727992f",
+        "texcoord_vb": "cc541390",
+        "ib": "cb1a6db9",
+        "object_indexes": [
+            0,
+            21066,
+            21354,
+            61644
+        ],
+        "object_index_counts": [
+            21066,
+            288,
+            40290,
+            5964
+        ],
+        "object_classifications": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "c0928025"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "7d3c4c3d"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "42fc25f0"
+                ]
+            ],
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "c0928025"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "7d3c4c3d"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "42fc25f0"
+                ]
+            ],
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "f2433e17"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "ddeaa4c3"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "de553410"
+                ]
+            ],
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "ed361b8f"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "96280008"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "57446a22"
+                ]
+            ]
+        ],
+        "textures": {
+            "c0928025": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "format": "R8G8B8A8_UNORM"
+            },
+            "7d3c4c3d": {
+                "format": "BC7_UNORM"
+            },
+            "42fc25f0": {
+                "format": "BC7_UNORM"
+            },
+            "f2433e17": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ddeaa4c3": {
+                "format": "BC7_UNORM"
+            },
+            "de553410": {
+                "format": "BC7_UNORM"
+            },
+            "ed361b8f": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "96280008": {
+                "format": "BC7_UNORM"
+            },
+            "57446a22": {
+                "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "",
+        "ib": "ebb6a59b",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            19965
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "ed361b8f"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "96280008"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "57446a22"
+                ]
+            ]
+        ],
+        "textures": {
+            "ed361b8f": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "b5a6355a1618b868",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "96280008": {
+                "format": "BC7_UNORM"
+            },
+            "57446a22": {
+                "format": "BC7_UNORM"
+            }
+        }
+    }
+]
