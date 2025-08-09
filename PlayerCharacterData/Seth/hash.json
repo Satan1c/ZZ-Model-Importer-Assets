@@ -26,12 +26,12 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "f51be622"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "d4de9ec1"
+                    "a855884d"
                 ],
                 [
                     "MaterialMap",
@@ -44,12 +44,12 @@
             "dc8e244d": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "f51be622": {
+            "ebac056e": {
                 "dhash": "5daadd6b522c51d6",
                 "format": "R8G8B8A8_UNORM"
             },
-            "d4de9ec1": {
-                "format": "BC6H_UF16"
+            "a855884d": {
+                "format": "BC7_UNORM"
             },
             "3c256565": {
                 "format": "BC7_UNORM"
@@ -83,12 +83,12 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "624d54ac"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "3d97c2ef"
+                    "5b205468"
                 ],
                 [
                     "MaterialMap",
@@ -101,12 +101,12 @@
             "7f8416ab": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "624d54ac": {
+            "ebac056e": {
                 "dhash": "daab1a91575926a2",
                 "format": "R8G8B8A8_UNORM"
             },
-            "3d97c2ef": {
-                "format": "BC6H_UF16"
+            "5b205468": {
+                "format": "BC7_UNORM"
             },
             "732d3f81": {
                 "format": "BC7_UNORM"

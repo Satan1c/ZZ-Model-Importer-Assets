@@ -29,7 +29,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "2910fbd0"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -51,7 +51,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "2910fbd0"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -69,8 +69,9 @@
             "3212a0ca": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "2910fbd0": {
-                "format": "BC7_UNORM"
+            "ebac056e": {
+                "dhash": "5ed56a999d52d216",
+                "format": "R8G8B8A8_UNORM"
             },
             "6e3ac847": {
                 "format": "BC7_UNORM"
@@ -107,7 +108,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "542c6b04"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -125,14 +126,112 @@
             "1fa7e18e": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "542c6b04": {
-                "format": "BC7_UNORM"
+            "ebac056e": {
+                "dhash": "19acba4a62d6dbaa",
+                "format": "R8G8B8A8_UNORM"
             },
             "35c2a022": {
                 "format": "BC7_UNORM"
             },
             "41054bb6": {
                 "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Bottle",
+        "root_vs": "9684c4091fc9e35a",
+        "draw_vb": "fca2b042",
+        "position_vb": "24282218",
+        "blend_vb": "807eb474",
+        "texcoord_vb": "1707933f",
+        "ib": "8e8426df",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            6624
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "1fa7e18e"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "35c2a022"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "41054bb6"
+                ]
+            ]
+        ],
+        "textures": {
+            "1fa7e18e": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "19acba4a62d6dbaa",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "35c2a022": {
+                "format": "BC7_UNORM"
+            },
+            "41054bb6": {
+                "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "6a492df0",
+        "ib": "f6e96452",
+        "object_indexes": [
+            0,
+            1458,
+            2586
+        ],
+        "object_index_counts": [
+            1458,
+            1128,
+            6924
+        ],
+        "object_classifications": [
+            "A",
+            "B",
+            "C"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "0b75cd32"
+                ]
+            ],
+            [],
+            []
+        ],
+        "textures": {
+            "0b75cd32": {
+                "format": "BC7_UNORM_SRGB"
             }
         }
     }

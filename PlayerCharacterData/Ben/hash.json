@@ -4,7 +4,7 @@
         "root_vs": "e8425f64cfb887cd",
         "draw_vb": "dfd93ee5",
         "position_vb": "b4db1979",
-        "blend_vb": "a2f79d33",
+        "blend_vb": "21dd67a7",
         "texcoord_vb": "c7b58675",
         "ib": "94288cca",
         "object_indexes": [
@@ -26,17 +26,17 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "1b79fa5c"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "cb84ed5e"
+                    "d27a8f6b"
                 ],
                 [
                     "MaterialMap",
                     ".dds",
-                    "3f4f6bc0"
+                    "2edd6f62"
                 ]
             ]
         ],
@@ -44,14 +44,72 @@
             "0313ed95": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "1b79fa5c": {
+            "ebac056e": {
+                "dhash": "e555239a4cb5ad7a",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "d27a8f6b": {
                 "format": "BC7_UNORM"
             },
-            "cb84ed5e": {
-                "format": "BC6H_UF16"
+            "2edd6f62": {
+                "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "",
+        "ib": "9c4f1a9a",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            21009
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "00002f2c"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "2fa5ffa7"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "12e5120e"
+                ]
+            ]
+        ],
+        "textures": {
+            "00002f2c": {
+                "format": "BC7_UNORM_SRGB"
             },
-            "3f4f6bc0": {
-                "format": "BC6H_UF16"
+            "ebac056e": {
+                "dhash": "67ed21bb51e254a0",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "2fa5ffa7": {
+                "format": "BC7_UNORM"
+            },
+            "12e5120e": {
+                "format": "BC7_UNORM"
             }
         }
     }

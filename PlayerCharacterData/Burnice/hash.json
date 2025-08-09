@@ -32,7 +32,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "438cf629"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -54,7 +54,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "438cf629"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -76,7 +76,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "438cf629"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -94,8 +94,9 @@
             "609b50a9": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "438cf629": {
-                "format": "BC7_UNORM"
+            "ebac056e": {
+                "dhash": "6a536a4b644996ed",
+                "format": "R8G8B8A8_UNORM"
             },
             "bf0042b9": {
                 "format": "BC7_UNORM"
@@ -132,7 +133,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "0f2c69e2"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -150,8 +151,9 @@
             "50bf6521": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "0f2c69e2": {
-                "format": "BC7_UNORM"
+            "ebac056e": {
+                "dhash": "cdeaeca9326baa54",
+                "format": "R8G8B8A8_UNORM"
             },
             "f4e05ee7": {
                 "format": "BC7_UNORM"
@@ -189,26 +191,14 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "e338bb82"
+                    "c4b6bb10"
                 ]
             ],
-            [
-                [
-                    "Diffuse",
-                    ".dds",
-                    "e338bb82"
-                ]
-            ],
-            [
-                [
-                    "Diffuse",
-                    ".dds",
-                    "e338bb82"
-                ]
-            ]
+            [],
+            []
         ],
         "textures": {
-            "e338bb82": {
+            "c4b6bb10": {
                 "format": "BC7_UNORM_SRGB"
             }
         }

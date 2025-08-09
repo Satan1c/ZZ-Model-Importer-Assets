@@ -5,7 +5,7 @@ topology: trianglelist
 format: DXGI_FORMAT_R16_UINT
 stride: 92
 first vertex: 0
-vertex count: 4940
+vertex count: 4905
 topology: trianglelist
 element[0]:
   SemanticName: POSITION

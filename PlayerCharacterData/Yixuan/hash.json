@@ -255,18 +255,18 @@
     {
         "component_name": "Bottle",
         "root_vs": "a0b21a8e787c5a98",
-        "draw_vb": "d000beae",
-        "position_vb": "d0ff2c18",
-        "blend_vb": "55638d51",
-        "texcoord_vb": "f05da93a",
-        "ib": "0219df6e",
+        "draw_vb": "05466ddf",
+        "position_vb": "8555098d",
+        "blend_vb": "d89da8eb",
+        "texcoord_vb": "ff4b112b",
+        "ib": "1630f2d0",
         "object_indexes": [
             0,
             66
         ],
         "object_index_counts": [
             66,
-            3510
+            3534
         ],
         "object_classifications": [
             "A",
@@ -352,9 +352,44 @@
             "A"
         ],
         "texture_hashes": [
-            []
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "7e38b38b"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "086ac064"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "83b02982"
+                ]
+            ]
         ],
-        "textures": {}
+        "textures": {
+            "7e38b38b": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "cd693266da999695",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "086ac064": {
+                "format": "BC7_UNORM"
+            },
+            "83b02982": {
+                "format": "BC7_UNORM"
+            }
+        }
     },
     {
         "component_name": "Coins",

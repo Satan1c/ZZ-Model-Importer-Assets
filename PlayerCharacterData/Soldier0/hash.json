@@ -39,7 +39,7 @@
                 [
                     "MaterialMap",
                     ".dds",
-                    "464847b3"
+                    "0b059f91"
                 ]
             ],
             [
@@ -61,7 +61,7 @@
                 [
                     "MaterialMap",
                     ".dds",
-                    "464847b3"
+                    "0b059f91"
                 ]
             ]
         ],
@@ -76,8 +76,8 @@
             "8d42a55b": {
                 "format": "BC7_UNORM"
             },
-            "464847b3": {
-                "format": "BC6H_UF16"
+            "0b059f91": {
+                "format": "BC7_UNORM"
             }
         }
     },
@@ -144,12 +144,17 @@
         "draw_vb": "",
         "position_vb": "",
         "blend_vb": "",
-        "texcoord_vb": "",
-        "ib": "f2f539b8",
+        "texcoord_vb": "fc66ecd0",
+        "ib": "e30ca87f",
         "object_indexes": [
             0,
-            690,
+            984,
             8442
+        ],
+        "object_index_counts": [
+            984,
+            7458,
+            1086
         ],
         "object_classifications": [
             "A",

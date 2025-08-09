@@ -29,7 +29,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "bd556e7a"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -51,7 +51,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "bd556e7a"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -69,7 +69,7 @@
             "f7ef1a53": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "bd556e7a": {
+            "ebac056e": {
                 "dhash": "a5ae2aaa57ab34a7",
                 "format": "R8G8B8A8_UNORM"
             },
@@ -108,7 +108,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "3b39827b"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -126,7 +126,7 @@
             "d1f56c7d": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "3b39827b": {
+            "ebac056e": {
                 "dhash": "6f55713aa228a5a9",
                 "format": "R8G8B8A8_UNORM"
             },

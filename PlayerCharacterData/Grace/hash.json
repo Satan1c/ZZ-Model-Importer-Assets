@@ -29,17 +29,17 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "846fab9a"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "8eddd041"
+                    "a22d2c2c"
                 ],
                 [
                     "MaterialMap",
                     ".dds",
-                    "3a38f6f9"
+                    "7bb81a4f"
                 ]
             ],
             [
@@ -51,17 +51,17 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "846fab9a"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "8eddd041"
+                    "a22d2c2c"
                 ],
                 [
                     "MaterialMap",
                     ".dds",
-                    "3a38f6f9"
+                    "7bb81a4f"
                 ]
             ]
         ],
@@ -69,14 +69,15 @@
             "a87d2822": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "846fab9a": {
+            "ebac056e": {
+                "dhash": "539aaf79950bf296",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "a22d2c2c": {
                 "format": "BC7_UNORM"
             },
-            "8eddd041": {
-                "format": "BC6H_UF16"
-            },
-            "3a38f6f9": {
-                "format": "BC6H_UF16"
+            "7bb81a4f": {
+                "format": "BC7_UNORM"
             }
         }
     },
@@ -110,12 +111,12 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "1e794b69"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "993fe3e1"
+                    "895fa458"
                 ],
                 [
                     "MaterialMap",
@@ -127,12 +128,12 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "210b3ebf"
+                    "9c7057e8"
                 ],
                 [
                     "NormalMap",
                     ".dds",
-                    "06cb1413"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -150,26 +151,59 @@
             "6d6ac4f4": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "1e794b69": {
-                "format": "BC7_UNORM"
+            "ebac056e": {
+                "format": "R8G8B8A8_UNORM"
             },
-            "993fe3e1": {
-                "format": "BC6H_UF16"
+            "895fa458": {
+                "format": "BC7_UNORM"
             },
             "e8345f2c": {
                 "format": "BC7_UNORM"
             },
-            "210b3ebf": {
+            "9c7057e8": {
                 "format": "BC7_UNORM_SRGB"
-            },
-            "06cb1413": {
-                "format": "BC7_UNORM"
             },
             "08082f5f": {
                 "format": "BC7_UNORM"
             },
             "f176398a": {
                 "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "c3b7516b",
+        "ib": "4d60568b",
+        "object_indexes": [
+            0,
+            8874
+        ],
+        "object_index_counts": [
+            8874,
+            1068
+        ],
+        "object_classifications": [
+            "A",
+            "B"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "7459ecf4"
+                ]
+            ],
+            []
+        ],
+        "textures": {
+            "7459ecf4": {
+                "format": "BC7_UNORM_SRGB"
             }
         }
     }

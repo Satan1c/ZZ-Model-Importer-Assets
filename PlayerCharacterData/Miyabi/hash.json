@@ -29,7 +29,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "4e91d830"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -51,7 +51,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "4e91d830"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -69,7 +69,7 @@
             "012e84e9": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "4e91d830": {
+            "ebac056e": {
                 "dhash": "a8aeac24ab54905d",
                 "format": "R8G8B8A8_UNORM"
             },
@@ -108,7 +108,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "f218beff"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -126,7 +126,7 @@
             "09a2bbd1": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "f218beff": {
+            "ebac056e": {
                 "dhash": "9a1e571356c6898b",
                 "format": "R8G8B8A8_UNORM"
             },
@@ -165,7 +165,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "4e91d830"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -183,7 +183,7 @@
             "012e84e9": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "4e91d830": {
+            "ebac056e": {
                 "dhash": "a8aeac24ab54905d",
                 "format": "R8G8B8A8_UNORM"
             },

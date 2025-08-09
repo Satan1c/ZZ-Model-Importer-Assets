@@ -26,7 +26,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "83ac7993"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -44,8 +44,9 @@
             "eb5d9d1c": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "83ac7993": {
-                "format": "BC7_UNORM"
+            "ebac056e": {
+                "dhash": "0a5175d7b5eac94d",
+                "format": "R8G8B8A8_UNORM"
             },
             "1145d2b8": {
                 "format": "BC7_UNORM"
@@ -82,7 +83,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "97637a8f"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -100,14 +101,51 @@
             "bf44bf67": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "97637a8f": {
-                "format": "BC7_UNORM"
+            "ebac056e": {
+                "dhash": "d22c4267368264d3",
+                "format": "R8G8B8A8_UNORM"
             },
             "95f4e9c8": {
                 "format": "BC7_UNORM"
             },
             "ed47722f": {
                 "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "1866cf6a",
+        "ib": "9f90cfaa",
+        "object_indexes": [
+            0,
+            8616
+        ],
+        "object_index_counts": [
+            8616,
+            1002
+        ],
+        "object_classifications": [
+            "A",
+            "B"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "802a3281"
+                ]
+            ],
+            []
+        ],
+        "textures": {
+            "802a3281": {
+                "format": "BC7_UNORM_SRGB"
             }
         }
     }

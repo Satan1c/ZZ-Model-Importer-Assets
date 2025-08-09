@@ -26,12 +26,12 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "593a5947"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "79953d32"
+                    "1146c5c3"
                 ],
                 [
                     "MaterialMap",
@@ -44,12 +44,12 @@
             "69ed4d11": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "593a5947": {
+            "ebac056e": {
                 "dhash": "abd6954ed255352f",
                 "format": "R8G8B8A8_UNORM"
             },
-            "79953d32": {
-                "format": "BC6H_UF16"
+            "1146c5c3": {
+                "format": "BC7_UNORM"
             },
             "b3034dff": {
                 "format": "BC7_UNORM"
@@ -83,12 +83,12 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "17d6e212"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "9cc2aaa0"
+                    "a32c39b9"
                 ],
                 [
                     "MaterialMap",
@@ -101,14 +101,71 @@
             "fed40302": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "17d6e212": {
+            "ebac056e": {
                 "dhash": "a1e9f16de8d3b22a",
                 "format": "R8G8B8A8_UNORM"
             },
-            "9cc2aaa0": {
-                "format": "BC6H_UF16"
+            "a32c39b9": {
+                "format": "BC7_UNORM"
             },
             "7fdee30d": {
+                "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Glasses",
+        "root_vs": "9684c4091fc9e35a",
+        "draw_vb": "8db48e03",
+        "position_vb": "17682368",
+        "blend_vb": "16060a52",
+        "texcoord_vb": "e527157e",
+        "ib": "90bc5b0f",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            288
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "69ed4d11"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "1146c5c3"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "b3034dff"
+                ]
+            ]
+        ],
+        "textures": {
+            "69ed4d11": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "abd6954ed255352f",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "1146c5c3": {
+                "format": "BC7_UNORM"
+            },
+            "b3034dff": {
                 "format": "BC7_UNORM"
             }
         }

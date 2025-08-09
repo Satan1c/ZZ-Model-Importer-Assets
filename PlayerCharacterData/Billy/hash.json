@@ -21,29 +21,38 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "0475db07"
+                    "ff939fb7"
                 ],
                 [
                     "NormalMap",
                     ".dds",
-                    "47bbe297"
+                    "798adba3"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "4817b1bc"
+                    "b6e1da4b"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "058d85b5"
                 ]
             ]
         ],
         "textures": {
-            "0475db07": {
+            "ff939fb7": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "47bbe297": {
+            "798adba3": {
+                "format": "R8G8B8A8_UNORM"
+            },
+            "b6e1da4b": {
                 "format": "BC7_UNORM"
             },
-            "4817b1bc": {
-                "format": "BC6H_UF16"
+            "058d85b5": {
+                "dhash": "ffff00ffffffffff",
+                "format": "BC7_UNORM"
             }
         }
     },
@@ -77,12 +86,12 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "56b5953e"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "789b054e"
+                    "6305a7f4"
                 ],
                 [
                     "MaterialMap",
@@ -99,12 +108,12 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "56b5953e"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
                     ".dds",
-                    "789b054e"
+                    "6305a7f4"
                 ],
                 [
                     "MaterialMap",
@@ -117,13 +126,75 @@
             "399d9865": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "56b5953e": {
+            "ebac056e": {
+                "dhash": "a99c665752ba651a",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "6305a7f4": {
                 "format": "BC7_UNORM"
             },
-            "789b054e": {
-                "format": "BC6H_UF16"
-            },
             "9cb20fa9": {
+                "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "",
+        "ib": "dc7978f3",
+        "object_indexes": [
+            0,
+            5412
+        ],
+        "object_index_counts": [
+            5412,
+            588
+        ],
+        "object_classifications": [
+            "A",
+            "B"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "6f8a9cdb"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "cf4769ce"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "3a7d88a1"
+                ]
+            ],
+            []
+        ],
+        "textures": {
+            "6f8a9cdb": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "12912b375bd6f996",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "cf4769ce": {
+                "format": "BC7_UNORM"
+            },
+            "3a7d88a1": {
                 "format": "BC7_UNORM"
             }
         }

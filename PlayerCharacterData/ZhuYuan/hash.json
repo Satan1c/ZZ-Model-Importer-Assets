@@ -26,7 +26,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "4ac1defe"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -44,8 +44,9 @@
             "7f823598": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "4ac1defe": {
-                "format": "BC7_UNORM"
+            "ebac056e": {
+                "dhash": "aa5693f12d30aa94",
+                "format": "R8G8B8A8_UNORM"
             },
             "d4ee59c7": {
                 "format": "BC7_UNORM"
@@ -82,7 +83,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "d81fb56e"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -100,8 +101,9 @@
             "a271e894": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "d81fb56e": {
-                "format": "BC7_UNORM"
+            "ebac056e": {
+                "dhash": "95dd535a527d1a5d",
+                "format": "R8G8B8A8_UNORM"
             },
             "d02bc66c": {
                 "format": "BC7_UNORM"
@@ -138,7 +140,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "fb35b7e9"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -156,8 +158,9 @@
             "6a33b25e": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "fb35b7e9": {
-                "format": "BC7_UNORM"
+            "ebac056e": {
+                "dhash": "333129ed7524225a",
+                "format": "R8G8B8A8_UNORM"
             },
             "e30f025b": {
                 "format": "BC7_UNORM"
@@ -197,7 +200,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "4ac1defe"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -219,7 +222,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "fb35b7e9"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -237,8 +240,8 @@
             "7f823598": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "4ac1defe": {
-                "format": "BC7_UNORM"
+            "ebac056e": {
+                "format": "R8G8B8A8_UNORM"
             },
             "d4ee59c7": {
                 "format": "BC7_UNORM"
@@ -248,9 +251,6 @@
             },
             "6a33b25e": {
                 "format": "BC7_UNORM_SRGB"
-            },
-            "fb35b7e9": {
-                "format": "BC7_UNORM"
             },
             "e30f025b": {
                 "format": "BC7_UNORM"
@@ -287,7 +287,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "fb35b7e9"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -305,14 +305,51 @@
             "6a33b25e": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "fb35b7e9": {
-                "format": "BC7_UNORM"
+            "ebac056e": {
+                "dhash": "333129ed7524225a",
+                "format": "R8G8B8A8_UNORM"
             },
             "e30f025b": {
                 "format": "BC7_UNORM"
             },
             "58d5c840": {
                 "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "0c6f696b",
+        "ib": "f1c241b7",
+        "object_indexes": [
+            0,
+            1056
+        ],
+        "object_index_counts": [
+            1056,
+            8568
+        ],
+        "object_classifications": [
+            "A",
+            "B"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "a1eabb9f"
+                ]
+            ],
+            []
+        ],
+        "textures": {
+            "a1eabb9f": {
+                "format": "BC7_UNORM_SRGB"
             }
         }
     }

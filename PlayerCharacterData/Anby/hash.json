@@ -31,7 +31,12 @@
                 [
                     "LightMap",
                     ".dds",
-                    "b54f2a3d"
+                    "057f3c55"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "790278b4"
                 ]
             ]
         ],
@@ -43,8 +48,12 @@
                 "dhash": "ca51836d5153d65a",
                 "format": "R8G8B8A8_UNORM"
             },
-            "b54f2a3d": {
-                "format": "BC6H_UF16"
+            "057f3c55": {
+                "format": "BC7_UNORM"
+            },
+            "790278b4": {
+                "dhash": "ffff1fffffffffff",
+                "format": "BC7_UNORM"
             }
         }
     },
@@ -83,7 +92,7 @@
                 [
                     "LightMap",
                     ".dds",
-                    "7c24acc9"
+                    "59b123c2"
                 ],
                 [
                     "MaterialMap",
@@ -105,7 +114,7 @@
                 [
                     "LightMap",
                     ".dds",
-                    "7c24acc9"
+                    "59b123c2"
                 ],
                 [
                     "MaterialMap",
@@ -122,8 +131,8 @@
                 "dhash": "5da5b5eb56cac538",
                 "format": "R8G8B8A8_UNORM"
             },
-            "7c24acc9": {
-                "format": "BC6H_UF16"
+            "59b123c2": {
+                "format": "BC7_UNORM"
             },
             "ccca3b8e": {
                 "format": "BC7_UNORM"

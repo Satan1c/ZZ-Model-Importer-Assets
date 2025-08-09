@@ -31,7 +31,7 @@
                 [
                     "LightMap",
                     ".dds",
-                    "d4838b9d"
+                    "11041778"
                 ],
                 [
                     "MaterialMap",
@@ -48,8 +48,8 @@
                 "dhash": "714aacb4763a35a9",
                 "format": "R8G8B8A8_UNORM"
             },
-            "d4838b9d": {
-                "format": "BC6H_UF16"
+            "11041778": {
+                "format": "BC7_UNORM"
             },
             "7217c146": {
                 "format": "BC7_UNORM"
@@ -93,7 +93,7 @@
                 [
                     "MaterialMap",
                     ".dds",
-                    "ba8e396b"
+                    "72885950"
                 ]
             ]
         ],
@@ -108,8 +108,8 @@
             "4b4d0ff6": {
                 "format": "BC7_UNORM"
             },
-            "ba8e396b": {
-                "format": "BC6H_UF16"
+            "72885950": {
+                "format": "BC7_UNORM"
             }
         }
     },

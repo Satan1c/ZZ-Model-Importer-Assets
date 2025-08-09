@@ -28,8 +28,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".jpg",
-                    "bf45c1f3"
+                    ".dds",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -50,8 +50,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".jpg",
-                    "bf45c1f3"
+                    ".dds",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -69,7 +69,10 @@
             "0fa60fe1": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "bf45c1f3": {},
+            "ebac056e": {
+                "dhash": "adbd6433355dcde5",
+                "format": "R8G8B8A8_UNORM"
+            },
             "1a3b30ba": {
                 "format": "BC7_UNORM"
             },
@@ -104,8 +107,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".jpg",
-                    "e02568b6"
+                    ".dds",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -123,7 +126,10 @@
             "474c7aa2": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "e02568b6": {},
+            "ebac056e": {
+                "dhash": "e8baeebd58c986ae",
+                "format": "R8G8B8A8_UNORM"
+            },
             "855d9fa3": {
                 "format": "BC7_UNORM"
             },
@@ -158,8 +164,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".jpg",
-                    "bf45c1f3"
+                    ".dds",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -177,7 +183,10 @@
             "0fa60fe1": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "bf45c1f3": {},
+            "ebac056e": {
+                "dhash": "adbd6433355dcde5",
+                "format": "R8G8B8A8_UNORM"
+            },
             "1a3b30ba": {
                 "format": "BC7_UNORM"
             },
@@ -212,8 +221,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".jpg",
-                    "b9aaa736"
+                    ".dds",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -223,7 +232,7 @@
                 [
                     "MaterialMap",
                     ".dds",
-                    "b3013a33"
+                    "0a99d9d5"
                 ]
             ]
         ],
@@ -231,12 +240,15 @@
             "a0be0ed3": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "b9aaa736": {},
+            "ebac056e": {
+                "dhash": "8153c4696496ca8e",
+                "format": "R8G8B8A8_UNORM"
+            },
             "8d9a16c7": {
                 "format": "BC7_UNORM"
             },
-            "b3013a33": {
-                "format": "BC6H_UF16"
+            "0a99d9d5": {
+                "format": "BC7_UNORM"
             }
         }
     },
@@ -266,8 +278,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".jpg",
-                    "bf45c1f3"
+                    ".dds",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -285,7 +297,10 @@
             "0fa60fe1": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "bf45c1f3": {},
+            "ebac056e": {
+                "dhash": "adbd6433355dcde5",
+                "format": "R8G8B8A8_UNORM"
+            },
             "1a3b30ba": {
                 "format": "BC7_UNORM"
             },
@@ -320,8 +335,8 @@
                 ],
                 [
                     "NormalMap",
-                    ".jpg",
-                    "e02568b6"
+                    ".dds",
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -339,7 +354,10 @@
             "474c7aa2": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "e02568b6": {},
+            "ebac056e": {
+                "dhash": "e8baeebd58c986ae",
+                "format": "R8G8B8A8_UNORM"
+            },
             "855d9fa3": {
                 "format": "BC7_UNORM"
             },
@@ -379,20 +397,8 @@
                     "4e2d5baa"
                 ]
             ],
-            [
-                [
-                    "Diffuse",
-                    ".dds",
-                    "4e2d5baa"
-                ]
-            ],
-            [
-                [
-                    "Diffuse",
-                    ".dds",
-                    "4e2d5baa"
-                ]
-            ]
+            [],
+            []
         ],
         "textures": {
             "4e2d5baa": {
