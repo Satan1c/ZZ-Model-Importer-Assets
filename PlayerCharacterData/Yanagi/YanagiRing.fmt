@@ -3,7 +3,7 @@ first index: 0
 index count: 840
 topology: trianglelist
 format: DXGI_FORMAT_R16_UINT
-stride: 76
+stride: 72
 first vertex: 0
 vertex count: 284
 topology: trianglelist
@@ -40,42 +40,34 @@ element[3]:
   InputSlotClass: per-vertex
   InstanceDataStepRate: 0
 element[4]:
-  SemanticName: BLENDWEIGHTS
+  SemanticName: COLOR
   SemanticIndex: 0
-  Format: R32_UINT
+  Format: R8G8B8A8_UNORM
   InputSlot: 0
   AlignedByteOffset: 44
   InputSlotClass: per-vertex
   InstanceDataStepRate: 0
 element[5]:
-  SemanticName: COLOR
+  SemanticName: TEXCOORD
   SemanticIndex: 0
-  Format: R8G8B8A8_UNORM
+  Format: R32G32_FLOAT
   InputSlot: 0
   AlignedByteOffset: 48
   InputSlotClass: per-vertex
   InstanceDataStepRate: 0
 element[6]:
   SemanticName: TEXCOORD
-  SemanticIndex: 0
+  SemanticIndex: 1
   Format: R32G32_FLOAT
   InputSlot: 0
-  AlignedByteOffset: 52
+  AlignedByteOffset: 56
   InputSlotClass: per-vertex
   InstanceDataStepRate: 0
 element[7]:
   SemanticName: TEXCOORD
-  SemanticIndex: 1
-  Format: R32G32_FLOAT
-  InputSlot: 0
-  AlignedByteOffset: 60
-  InputSlotClass: per-vertex
-  InstanceDataStepRate: 0
-element[8]:
-  SemanticName: TEXCOORD
   SemanticIndex: 2
   Format: R32G32_FLOAT
   InputSlot: 0
-  AlignedByteOffset: 68
+  AlignedByteOffset: 64
   InputSlotClass: per-vertex
   InstanceDataStepRate: 0
