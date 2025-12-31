@@ -2,18 +2,18 @@
     {
         "component_name": "Hair",
         "root_vs": "e8425f64cfb887cd",
-        "draw_vb": "2d06e785",
-        "position_vb": "e7a3b7dc",
-        "blend_vb": "8721477f",
-        "texcoord_vb": "acec29f8",
-        "ib": "9268a5af",
+        "draw_vb": "74bc0b7f",
+        "position_vb": "33a09cfe",
+        "blend_vb": "e42171df",
+        "texcoord_vb": "fa617c9a",
+        "ib": "3275b812",
         "object_indexes": [
             0,
-            33780
+            16986
         ],
         "object_index_counts": [
-            33780,
-            1626
+            16986,
+            1572
         ],
         "object_classifications": [
             "A",
@@ -139,12 +139,69 @@
         }
     },
     {
+        "component_name": "Arms",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "2b5dc947",
+        "position_vb": "82e7c056",
+        "blend_vb": "d06a9206",
+        "texcoord_vb": "6d482e21",
+        "ib": "294a319a",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            16848
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "f7ef1a53"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "9ec4cd4f"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "5e34e275"
+                ]
+            ]
+        ],
+        "textures": {
+            "f7ef1a53": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "a5ae2aaa57ab34a7",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "9ec4cd4f": {
+                "format": "BC7_UNORM"
+            },
+            "5e34e275": {
+                "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
         "component_name": "Face",
         "root_vs": "",
         "draw_vb": "",
         "position_vb": "",
         "blend_vb": "",
-        "texcoord_vb": "9f2f7c53",
+        "texcoord_vb": "1fa404c1",
         "ib": "ef86fc9f",
         "object_indexes": [
             0,
