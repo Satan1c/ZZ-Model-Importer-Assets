@@ -86,11 +86,11 @@
     {
         "component_name": "Body",
         "root_vs": "e8425f64cfb887cd",
-        "draw_vb": "02c9dc4b",
-        "position_vb": "0b3c5e7c",
-        "blend_vb": "01b0c8b6",
-        "texcoord_vb": "862dc27a",
-        "ib": "860e1558",
+        "draw_vb": "19e5f486",
+        "position_vb": "8a4e97cd",
+        "blend_vb": "f3dedb50",
+        "texcoord_vb": "d761e076",
+        "ib": "d509bdd4",
         "object_indexes": [
             0
         ],
