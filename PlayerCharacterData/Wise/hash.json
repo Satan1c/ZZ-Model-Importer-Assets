@@ -78,7 +78,7 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "868709f2"
+                    "f2fb7a37"
                 ],
                 [
                     "NormalMap",
@@ -98,7 +98,7 @@
             ]
         ],
         "textures": {
-            "868709f2": {
+            "f2fb7a37": {
                 "format": "BC7_UNORM_SRGB"
             },
             "ebac056e": {
