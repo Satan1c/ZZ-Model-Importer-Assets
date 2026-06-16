@@ -1,0 +1,401 @@
+[
+    {
+        "component_name": "Hair",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "0a1f876f",
+        "position_vb": "2182114e",
+        "blend_vb": "794d5c7b",
+        "texcoord_vb": "bedc10c4",
+        "ib": "b126d40d",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            6759
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "ff939fb7"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "798adba3"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "b6e1da4b"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "058d85b5"
+                ]
+            ]
+        ],
+        "textures": {
+            "ff939fb7": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "798adba3": {
+                "format": "R8G8B8A8_UNORM"
+            },
+            "b6e1da4b": {
+                "format": "BC7_UNORM"
+            },
+            "058d85b5": {
+                "dhash": "ffff00ffffffffff",
+                "format": "BC7_UNORM"
+            }
+        }
+    },
+    {
+        "component_name": "Torso",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "617a4f7c",
+        "position_vb": "45992c18",
+        "blend_vb": "a829800f",
+        "texcoord_vb": "97c35484",
+        "ib": "b602e4de",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            11670
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "d82e8cd7"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "a28930f3"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "f8f7fdbe"
+                ]
+            ]
+        ],
+        "textures": {
+            "d82e8cd7": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "93a54556ce505595",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "a28930f3": {
+                "format": "BC6H_UF16"
+            },
+            "f8f7fdbe": {
+                "format": "BC6H_UF16"
+            }
+        }
+    },
+    {
+        "component_name": "Legs",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "c0d45183",
+        "position_vb": "b792110b",
+        "blend_vb": "ccfa3c1f",
+        "texcoord_vb": "203e1a47",
+        "ib": "099cc55b",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            45870
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "30b6b9c7"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "da2181cf"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "d85dec5d"
+                ]
+            ]
+        ],
+        "textures": {
+            "30b6b9c7": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "9288d95a5d524d31",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "da2181cf": {
+                "format": "BC6H_UF16"
+            },
+            "d85dec5d": {
+                "format": "BC6H_UF16"
+            }
+        }
+    },
+    {
+        "component_name": "Arm",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "5a7ee5ae",
+        "position_vb": "0d842713",
+        "blend_vb": "6d19734d",
+        "texcoord_vb": "d4575d84",
+        "ib": "85ec4f39",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            22926
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "6fe50be9"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "c0a681c1"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "95454832"
+                ]
+            ]
+        ],
+        "textures": {
+            "6fe50be9": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "93b5a9d96565d416",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "c0a681c1": {
+                "format": "BC6H_UF16"
+            },
+            "95454832": {
+                "format": "BC6H_UF16"
+            }
+        }
+    },
+    {
+        "component_name": "Fur",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "b729d418",
+        "position_vb": "b5ba7f2c",
+        "blend_vb": "0c780fde",
+        "texcoord_vb": "6cbb0e03",
+        "ib": "fed4432c",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            14424
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "d82e8cd7"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "a28930f3"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "f8f7fdbe"
+                ]
+            ]
+        ],
+        "textures": {
+            "d82e8cd7": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "93a54556ce505595",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "a28930f3": {
+                "format": "BC6H_UF16"
+            },
+            "f8f7fdbe": {
+                "format": "BC6H_UF16"
+            }
+        }
+    },
+    {
+        "component_name": "BackPads",
+        "root_vs": "a0b21a8e787c5a98",
+        "draw_vb": "730440ae",
+        "position_vb": "9eda96ca",
+        "blend_vb": "14896011",
+        "texcoord_vb": "02125c63",
+        "ib": "169e16c1",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            2844
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "d82e8cd7"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "a28930f3"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "f8f7fdbe"
+                ]
+            ]
+        ],
+        "textures": {
+            "d82e8cd7": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "93a54556ce505595",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "a28930f3": {
+                "format": "BC6H_UF16"
+            },
+            "f8f7fdbe": {
+                "format": "BC6H_UF16"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "be8fd496",
+        "texcoord_vb": "",
+        "ib": "47be3135",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            5964
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "f55b5dbb"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "ba8a1e40"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "bdc617ad"
+                ]
+            ]
+        ],
+        "textures": {
+            "f55b5dbb": {
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "0b2c6cea59ec49d3",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "ba8a1e40": {
+                "format": "BC6H_UF16"
+            },
+            "bdc617ad": {
+                "format": "BC6H_UF16"
+            }
+        }
+    }
+]
