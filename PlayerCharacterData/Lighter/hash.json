@@ -21,7 +21,7 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "c5d60a1d"
+                    "4e088042"
                 ],
                 [
                     "NormalMap",
@@ -36,12 +36,12 @@
                 [
                     "MaterialMap",
                     ".dds",
-                    "d5ba9ea6"
+                    "d331b850"
                 ]
             ]
         ],
         "textures": {
-            "c5d60a1d": {
+            "4e088042": {
                 "format": "BC7_UNORM_SRGB"
             },
             "ebac056e": {
@@ -51,7 +51,7 @@
             "6d3f91bc": {
                 "format": "BC7_UNORM"
             },
-            "d5ba9ea6": {
+            "d331b850": {
                 "format": "BC7_UNORM"
             }
         }

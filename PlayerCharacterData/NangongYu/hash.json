@@ -106,7 +106,7 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "2d290490"
+                    "11254966"
                 ],
                 [
                     "NormalMap",
@@ -128,7 +128,7 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "2d290490"
+                    "11254966"
                 ],
                 [
                     "NormalMap",
@@ -148,7 +148,7 @@
             ]
         ],
         "textures": {
-            "2d290490": {
+            "11254966": {
                 "format": "BC7_UNORM_SRGB"
             },
             "ebac056e": {
@@ -185,7 +185,7 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "2d290490"
+                    "11254966"
                 ],
                 [
                     "NormalMap",
@@ -205,7 +205,7 @@
             ]
         ],
         "textures": {
-            "2d290490": {
+            "11254966": {
                 "format": "BC7_UNORM_SRGB"
             },
             "ebac056e": {
@@ -242,7 +242,7 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "2d290490"
+                    "11254966"
                 ],
                 [
                     "NormalMap",
@@ -262,7 +262,7 @@
             ]
         ],
         "textures": {
-            "2d290490": {
+            "11254966": {
                 "format": "BC7_UNORM_SRGB"
             },
             "ebac056e": {

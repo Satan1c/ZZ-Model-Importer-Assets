@@ -153,7 +153,7 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "f8739729"
+                    "ec85e98d"
                 ],
                 [
                     "NormalMap",
@@ -194,7 +194,7 @@
             "abb852a0": {
                 "format": "BC6H_UF16"
             },
-            "f8739729": {
+            "ec85e98d": {
                 "format": "BC7_UNORM_SRGB"
             },
             "6fadb6f5": {
@@ -230,7 +230,7 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "f8739729"
+                    "ec85e98d"
                 ],
                 [
                     "NormalMap",
@@ -252,7 +252,7 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "f8739729"
+                    "ec85e98d"
                 ],
                 [
                     "NormalMap",
@@ -272,7 +272,7 @@
             ]
         ],
         "textures": {
-            "f8739729": {
+            "ec85e98d": {
                 "format": "BC7_UNORM_SRGB"
             },
             "ebac056e": {
