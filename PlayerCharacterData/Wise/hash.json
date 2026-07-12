@@ -4,7 +4,7 @@
         "root_vs": "e8425f64cfb887cd",
         "draw_vb": "ef9c0510",
         "position_vb": "e8df7ff3",
-        "blend_vb": "edfd1666",
+        "blend_vb": "68e4f572",
         "texcoord_vb": "774071dd",
         "ib": "d5ca0411",
         "object_indexes": [
@@ -61,7 +61,7 @@
         "root_vs": "e8425f64cfb887cd",
         "draw_vb": "b581dc0a",
         "position_vb": "67f21c9f",
-        "blend_vb": "46462bd8",
+        "blend_vb": "03dadd2a",
         "texcoord_vb": "91fbd2fa",
         "ib": "8d6acf4e",
         "object_indexes": [
@@ -78,7 +78,7 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "f2fb7a37"
+                    "a9652fa4"
                 ],
                 [
                     "NormalMap",
@@ -98,7 +98,7 @@
             ]
         ],
         "textures": {
-            "f2fb7a37": {
+            "a9652fa4": {
                 "format": "BC7_UNORM_SRGB"
             },
             "ebac056e": {
@@ -175,12 +175,16 @@
         "root_vs": "",
         "draw_vb": "",
         "position_vb": "",
-        "blend_vb": "757bc7cc",
+        "blend_vb": "015fbf96",
         "texcoord_vb": "c83b6cbf",
         "ib": "1fdaf388",
         "object_indexes": [
             0,
             9258
+        ],
+        "object_index_counts": [
+            9258,
+            876
         ],
         "object_classifications": [
             "A",

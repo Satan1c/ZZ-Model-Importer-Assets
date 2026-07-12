@@ -345,51 +345,13 @@
         "object_indexes": [
             0
         ],
-        "object_index_counts": [
-            66
-        ],
         "object_classifications": [
             "A"
         ],
         "texture_hashes": [
-            [
-                [
-                    "Diffuse",
-                    ".dds",
-                    "7e38b38b"
-                ],
-                [
-                    "NormalMap",
-                    ".dds",
-                    "ebac056e"
-                ],
-                [
-                    "LightMap",
-                    ".dds",
-                    "086ac064"
-                ],
-                [
-                    "MaterialMap",
-                    ".dds",
-                    "83b02982"
-                ]
-            ]
+            []
         ],
-        "textures": {
-            "7e38b38b": {
-                "format": "BC7_UNORM_SRGB"
-            },
-            "ebac056e": {
-                "dhash": "cd693266da999695",
-                "format": "R8G8B8A8_UNORM"
-            },
-            "086ac064": {
-                "format": "BC7_UNORM"
-            },
-            "83b02982": {
-                "format": "BC7_UNORM"
-            }
-        }
+        "textures": {}
     },
     {
         "component_name": "Coins",
