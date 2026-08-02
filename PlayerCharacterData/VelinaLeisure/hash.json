@@ -336,21 +336,53 @@
         }
     },
     {
+        "component_name": "Eyebrows",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "f18dd23f",
+        "texcoord_vb": "",
+        "ib": "1914d1e4",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            168
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "93ce2562"
+                ]
+            ]
+        ],
+        "textures": {
+            "93ce2562": {
+                "format": "BC7_UNORM_SRGB"
+            }
+        }
+    },
+    {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "19ead1b7",
+        "draw_vb": "bfa3b361",
         "position_vb": "",
-        "blend_vb": "98ecf569",
-        "texcoord_vb": "641bedfb",
-        "ib": "6cfb2498",
+        "blend_vb": "76fe8eed",
+        "texcoord_vb": "69304ff6",
+        "ib": "2414f4b9",
         "object_indexes": [
             0,
-            7182,
+            7398,
             9888
         ],
         "object_index_counts": [
-            7182,
-            2706,
+            7398,
+            2490,
             1182
         ],
         "object_classifications": [

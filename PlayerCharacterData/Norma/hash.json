@@ -29,7 +29,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "fc98a89c"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -51,7 +51,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "fc98a89c"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -69,7 +69,7 @@
             "9593fbbd": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "fc98a89c": {
+            "ebac056e": {
                 "format": "BC6H_UF16"
             },
             "a0010ed7": {
@@ -113,7 +113,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "37da98f5"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -135,7 +135,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "37da98f5"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -157,7 +157,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "37da98f5"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -175,7 +175,7 @@
             "8dbb873b": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "37da98f5": {
+            "ebac056e": {
                 "format": "BC6H_UF16"
             },
             "13e85378": {
@@ -213,7 +213,7 @@
                 [
                     "NormalMap",
                     ".dds",
-                    "fc98a89c"
+                    "ebac056e"
                 ],
                 [
                     "LightMap",
@@ -231,7 +231,7 @@
             "9593fbbd": {
                 "format": "BC7_UNORM_SRGB"
             },
-            "fc98a89c": {
+            "ebac056e": {
                 "format": "BC6H_UF16"
             },
             "a0010ed7": {

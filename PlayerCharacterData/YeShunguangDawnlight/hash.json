@@ -620,6 +620,36 @@
         }
     },
     {
+        "component_name": "Eyebrows",
+        "root_vs": "",
+        "draw_vb": "",
+        "position_vb": "",
+        "blend_vb": "",
+        "texcoord_vb": "287c161c",
+        "ib": "611df76d",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            132
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "6ed0c951"
+                ]
+            ]
+        ],
+        "textures": {
+            "6ed0c951": {}
+        }
+    },
+    {
         "component_name": "Face",
         "root_vs": "",
         "draw_vb": "",
