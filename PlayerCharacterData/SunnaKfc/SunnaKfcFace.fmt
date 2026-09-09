@@ -1,0 +1,99 @@
+byte offset: 0
+first index: 0
+index count: 2652
+topology: trianglelist
+format: DXGI_FORMAT_R16_UINT
+byte offset: 0
+first index: 2652
+index count: 6852
+topology: trianglelist
+format: DXGI_FORMAT_R16_UINT
+byte offset: 0
+first index: 9504
+index count: 2190
+topology: trianglelist
+format: DXGI_FORMAT_R16_UINT
+stride: 120
+first vertex: 0
+vertex count: 3108
+topology: trianglelist
+element[0]:
+  SemanticName: POSITION
+  SemanticIndex: 0
+  Format: R32G32B32_FLOAT
+  InputSlot: 0
+  AlignedByteOffset: 0
+  InputSlotClass: per-vertex
+  InstanceDataStepRate: 0
+element[1]:
+  SemanticName: NORMAL
+  SemanticIndex: 0
+  Format: R32G32B32_FLOAT
+  InputSlot: 0
+  AlignedByteOffset: 12
+  InputSlotClass: per-vertex
+  InstanceDataStepRate: 0
+element[2]:
+  SemanticName: TANGENT
+  SemanticIndex: 0
+  Format: R32G32B32A32_FLOAT
+  InputSlot: 0
+  AlignedByteOffset: 24
+  InputSlotClass: per-vertex
+  InstanceDataStepRate: 0
+element[3]:
+  SemanticName: BLENDWEIGHTS
+  SemanticIndex: 0
+  Format: R32G32B32A32_FLOAT
+  InputSlot: 0
+  AlignedByteOffset: 40
+  InputSlotClass: per-vertex
+  InstanceDataStepRate: 0
+element[4]:
+  SemanticName: BLENDINDICES
+  SemanticIndex: 0
+  Format: R32G32B32A32_UINT
+  InputSlot: 0
+  AlignedByteOffset: 56
+  InputSlotClass: per-vertex
+  InstanceDataStepRate: 0
+element[5]:
+  SemanticName: COLOR
+  SemanticIndex: 0
+  Format: R32G32B32A32_FLOAT
+  InputSlot: 0
+  AlignedByteOffset: 72
+  InputSlotClass: per-vertex
+  InstanceDataStepRate: 0
+element[6]:
+  SemanticName: TEXCOORD
+  SemanticIndex: 0
+  Format: R32G32_FLOAT
+  InputSlot: 0
+  AlignedByteOffset: 88
+  InputSlotClass: per-vertex
+  InstanceDataStepRate: 0
+element[7]:
+  SemanticName: TEXCOORD
+  SemanticIndex: 1
+  Format: R32G32_FLOAT
+  InputSlot: 0
+  AlignedByteOffset: 96
+  InputSlotClass: per-vertex
+  InstanceDataStepRate: 0
+element[8]:
+  SemanticName: TEXCOORD
+  SemanticIndex: 2
+  Format: R32G32_FLOAT
+  InputSlot: 0
+  AlignedByteOffset: 104
+  InputSlotClass: per-vertex
+  InstanceDataStepRate: 0
+element[9]:
+  SemanticName: TEXCOORD
+  SemanticIndex: 3
+  Format: R32G32_FLOAT
+  InputSlot: 0
+  AlignedByteOffset: 112
+  InputSlotClass: per-vertex
+  InstanceDataStepRate: 0
