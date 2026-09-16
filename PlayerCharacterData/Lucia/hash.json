@@ -223,7 +223,7 @@
         "draw_vb": "",
         "position_vb": "",
         "blend_vb": "",
-        "texcoord_vb": "05342ce9",
+        "texcoord_vb": "9e121fda",
         "ib": "84eaa4c6",
         "object_indexes": [
             0
@@ -248,7 +248,7 @@
         "draw_vb": "",
         "position_vb": "",
         "blend_vb": "",
-        "texcoord_vb": "9648c6d3",
+        "texcoord_vb": "43cb221f",
         "ib": "6986f28e",
         "object_indexes": [
             0,
