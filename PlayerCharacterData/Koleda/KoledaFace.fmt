@@ -8,7 +8,7 @@ first index: 8112
 index count: 1122
 topology: trianglelist
 format: DXGI_FORMAT_R16_UINT
-stride: 108
+stride: 120
 first vertex: 0
 vertex count: 2592
 topology: trianglelist
@@ -55,7 +55,7 @@ element[4]:
 element[5]:
   SemanticName: COLOR
   SemanticIndex: 0
-  Format: R8G8B8A8_UNORM
+  Format: R32G32B32A32_FLOAT
   InputSlot: 0
   AlignedByteOffset: 72
   InputSlotClass: per-vertex
@@ -65,7 +65,7 @@ element[6]:
   SemanticIndex: 0
   Format: R32G32_FLOAT
   InputSlot: 0
-  AlignedByteOffset: 76
+  AlignedByteOffset: 88
   InputSlotClass: per-vertex
   InstanceDataStepRate: 0
 element[7]:
@@ -73,7 +73,7 @@ element[7]:
   SemanticIndex: 1
   Format: R32G32_FLOAT
   InputSlot: 0
-  AlignedByteOffset: 84
+  AlignedByteOffset: 96
   InputSlotClass: per-vertex
   InstanceDataStepRate: 0
 element[8]:
@@ -81,7 +81,7 @@ element[8]:
   SemanticIndex: 2
   Format: R32G32_FLOAT
   InputSlot: 0
-  AlignedByteOffset: 92
+  AlignedByteOffset: 104
   InputSlotClass: per-vertex
   InstanceDataStepRate: 0
 element[9]:
@@ -89,6 +89,6 @@ element[9]:
   SemanticIndex: 3
   Format: R32G32_FLOAT
   InputSlot: 0
-  AlignedByteOffset: 100
+  AlignedByteOffset: 112
   InputSlotClass: per-vertex
   InstanceDataStepRate: 0
