@@ -204,11 +204,27 @@
         ]
     },
     {
+        "component_name": "CombatKama",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "39b6000b",
+        "position_vb": "9662128e",
+        "blend_vb": "ba80c02b",
+        "texcoord_vb": "f95d8b57",
+        "ib": "81bca595",
+        "object_indexes": [
+            0
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": []
+    },
+    {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "3578d11c",
         "position_vb": "",
-        "blend_vb": "",
+        "blend_vb": "52400cce",
         "texcoord_vb": "37a09c33",
         "ib": "507384ea",
         "object_indexes": [

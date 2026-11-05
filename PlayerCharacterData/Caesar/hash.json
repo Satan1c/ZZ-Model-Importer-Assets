@@ -80,7 +80,7 @@
     {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "700350dc",
         "position_vb": "",
         "blend_vb": "",
         "texcoord_vb": "",

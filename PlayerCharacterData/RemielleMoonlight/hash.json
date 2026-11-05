@@ -314,10 +314,10 @@
     {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "0faf109a",
         "position_vb": "",
         "blend_vb": "3ba8ce1b",
-        "texcoord_vb": "",
+        "texcoord_vb": "7e8be536",
         "ib": "7fbbcf0d",
         "object_indexes": [
             0,

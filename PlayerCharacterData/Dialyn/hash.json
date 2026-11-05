@@ -153,9 +153,9 @@
     {
         "component_name": "Brows",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "fecc9606",
         "position_vb": "",
-        "blend_vb": "",
+        "blend_vb": "7ec67741",
         "texcoord_vb": "27fd9193",
         "ib": "d860525e",
         "object_indexes": [
@@ -180,9 +180,9 @@
     {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "fe5fb676",
         "position_vb": "",
-        "blend_vb": "",
+        "blend_vb": "08923d3e",
         "texcoord_vb": "dafc9647",
         "ib": "facb2461",
         "object_indexes": [

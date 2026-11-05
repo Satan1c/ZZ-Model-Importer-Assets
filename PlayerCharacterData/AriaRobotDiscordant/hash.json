@@ -153,10 +153,10 @@
     {
         "component_name": "Eyes",
         "root_vs": "",
-        "draw_vb": "",
-        "position_vb": "",
+        "draw_vb": "390a4a23",
+        "position_vb": "cf12b575",
         "blend_vb": "71fabd1a",
-        "texcoord_vb": "",
+        "texcoord_vb": "22b99744",
         "ib": "db7c8d25",
         "object_indexes": [
             0
@@ -180,7 +180,7 @@
     {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "f0c79e51",
         "position_vb": "",
         "blend_vb": "ea540ea2",
         "texcoord_vb": "e619a2b8",

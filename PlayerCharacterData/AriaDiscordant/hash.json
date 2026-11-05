@@ -178,7 +178,7 @@
     {
         "component_name": "Eyebrows",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "cd444ce7",
         "position_vb": "",
         "blend_vb": "3b2d89e0",
         "texcoord_vb": "aeeeaa7f",
@@ -205,7 +205,7 @@
     {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "fc43d4db",
         "position_vb": "",
         "blend_vb": "3f418ccb",
         "texcoord_vb": "c493b91c",

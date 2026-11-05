@@ -153,10 +153,10 @@
     {
         "component_name": "Screen",
         "root_vs": "",
-        "draw_vb": "",
-        "position_vb": "",
+        "draw_vb": "dd676093",
+        "position_vb": "6f7ae47c",
         "blend_vb": "2ef8be58",
-        "texcoord_vb": "",
+        "texcoord_vb": "541d5b0f",
         "ib": "0b9bd38f",
         "object_indexes": [
             0
@@ -180,7 +180,7 @@
     {
         "component_name": "EyeBrows",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "9f0ab8cd",
         "position_vb": "",
         "blend_vb": "f5daa764",
         "texcoord_vb": "fd41220d",
@@ -207,7 +207,7 @@
     {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "9679c257",
         "position_vb": "",
         "blend_vb": "21299f88",
         "texcoord_vb": "f5ce8320",

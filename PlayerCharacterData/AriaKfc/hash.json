@@ -153,7 +153,7 @@
     {
         "component_name": "Eyebrows",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "cd444ce7",
         "position_vb": "",
         "blend_vb": "3b2d89e0",
         "texcoord_vb": "aeeeaa7f",

@@ -116,7 +116,7 @@
             ]
         ]
     },
-	    {
+    {
         "component_name": "Hat",
         "root_vs": "9684c4091fc9e35a",
         "draw_vb": "759a4b9f",
@@ -161,10 +161,10 @@
     {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "682e8e8d",
         "position_vb": "",
         "blend_vb": "4aae3329",
-        "texcoord_vb": "",
+        "texcoord_vb": "1eee2121",
         "ib": "ebb6a59b",
         "object_indexes": [
             0
