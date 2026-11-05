@@ -173,9 +173,9 @@
     {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "d7802a0b",
         "position_vb": "",
-        "blend_vb": "",
+        "blend_vb": "512615d6",
         "texcoord_vb": "768c9ec4",
         "ib": "321768df",
         "object_indexes": [

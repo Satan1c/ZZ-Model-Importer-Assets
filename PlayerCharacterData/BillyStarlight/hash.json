@@ -344,10 +344,10 @@
     {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "eabcb930",
         "position_vb": "",
         "blend_vb": "be8fd496",
-        "texcoord_vb": "",
+        "texcoord_vb": "7d045e09",
         "ib": "47be3135",
         "object_indexes": [
             0

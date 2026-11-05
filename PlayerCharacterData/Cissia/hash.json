@@ -322,7 +322,7 @@
     {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "a2d2a224",
         "position_vb": "",
         "blend_vb": "ed3245f0",
         "texcoord_vb": "2bc69f3c",

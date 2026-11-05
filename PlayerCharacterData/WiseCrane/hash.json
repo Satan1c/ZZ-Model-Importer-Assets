@@ -21,7 +21,7 @@
                 [
                     "Diffuse",
                     ".dds",
-                    "28005a5b"
+                    "e366dd6a"
                 ],
                 [
                     "NormalMap",
@@ -41,7 +41,7 @@
             ]
         ],
         "textures": {
-            "28005a5b": {
+            "e366dd6a": {
                 "format": "BC7_UNORM_SRGB"
             },
             "ebac056e": {
@@ -230,7 +230,7 @@
     {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "6c4552bb",
         "position_vb": "",
         "blend_vb": "015fbf96",
         "texcoord_vb": "2b320847",

@@ -622,9 +622,9 @@
     {
         "component_name": "Eyebrows",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "9f0ab8cd",
         "position_vb": "",
-        "blend_vb": "",
+        "blend_vb": "f5daa764",
         "texcoord_vb": "014159dd",
         "ib": "611df76d",
         "object_indexes": [
@@ -652,9 +652,9 @@
     {
         "component_name": "Face",
         "root_vs": "",
-        "draw_vb": "",
+        "draw_vb": "2f2f9780",
         "position_vb": "",
-        "blend_vb": "",
+        "blend_vb": "fa261a46",
         "texcoord_vb": "bf705014",
         "ib": "c28e6303",
         "object_indexes": [
