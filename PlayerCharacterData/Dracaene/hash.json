@@ -1,0 +1,355 @@
+[
+    {
+        "component_name": "Hair",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "f74a368c",
+        "position_vb": "6491283e",
+        "blend_vb": "d5346e02",
+        "texcoord_vb": "2630090f",
+        "ib": "9303ac84",
+        "object_indexes": [
+            0,
+            8610
+        ],
+        "object_index_counts": [
+            8610,
+            14106
+        ],
+        "object_classifications": [
+            "A",
+            "B"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "ffa4714b"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "8e86ef05"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "4e7b57af"
+                ]
+            ],
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "ffa4714b"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "8e86ef05"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "4e7b57af"
+                ]
+            ]
+        ],
+        "textures": {
+            "ffa4714b": {
+                "dhash": "9356d26d5d1ebbda",
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "9c498d4665b4ad69",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "8e86ef05": {
+                "dhash": "9ad4ebaaa356ba8a",
+                "format": "BC6H_UF16"
+            },
+            "4e7b57af": {
+                "dhash": "62680c0203010100",
+                "format": "BC6H_UF16"
+            }
+        }
+    },
+    {
+        "component_name": "Body",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "ce4e9149",
+        "position_vb": "0fb6190c",
+        "blend_vb": "941ec532",
+        "texcoord_vb": "a837a54f",
+        "ib": "8242fef3",
+        "object_indexes": [
+            0,
+            16557
+        ],
+        "object_index_counts": [
+            16557,
+            13161
+        ],
+        "object_classifications": [
+            "A",
+            "B"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "ffa4714b"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "8e86ef05"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "4e7b57af"
+                ]
+            ],
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "a54730fe"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "86e7adc6"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "36460bf8"
+                ]
+            ]
+        ],
+        "textures": {
+            "ffa4714b": {
+                "dhash": "9356d26d5d1ebbda",
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "9c498d4665b4ad69",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "8e86ef05": {
+                "dhash": "9ad4ebaaa356ba8a",
+                "format": "BC6H_UF16"
+            },
+            "4e7b57af": {
+                "dhash": "62680c0203010100",
+                "format": "BC6H_UF16"
+            },
+            "a54730fe": {
+                "dhash": "8be7b0d053edd983",
+                "format": "BC7_UNORM_SRGB"
+            },
+            "86e7adc6": {
+                "dhash": "abaa2bac3266ab70",
+                "format": "BC6H_UF16"
+            },
+            "36460bf8": {
+                "dhash": "8fe7b0aa68e9cd8b",
+                "format": "BC6H_UF16"
+            }
+        }
+    },
+    {
+        "component_name": "Dress",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "d16c9477",
+        "position_vb": "fa428afb",
+        "blend_vb": "2a724faf",
+        "texcoord_vb": "79f1ea23",
+        "ib": "b7ca8a1d",
+        "object_indexes": [
+            0,
+            31593
+        ],
+        "object_index_counts": [
+            31593,
+            11382
+        ],
+        "object_classifications": [
+            "A",
+            "B"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "a54730fe"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "86e7adc6"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "36460bf8"
+                ]
+            ],
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "ffa4714b"
+                ],
+                [
+                    "NormalMap",
+                    ".dds",
+                    "ebac056e"
+                ],
+                [
+                    "LightMap",
+                    ".dds",
+                    "8e86ef05"
+                ],
+                [
+                    "MaterialMap",
+                    ".dds",
+                    "4e7b57af"
+                ]
+            ]
+        ],
+        "textures": {
+            "a54730fe": {
+                "dhash": "8be7b0d053edd983",
+                "format": "BC7_UNORM_SRGB"
+            },
+            "ebac056e": {
+                "dhash": "9bd698ba96aaaa56",
+                "format": "R8G8B8A8_UNORM"
+            },
+            "86e7adc6": {
+                "dhash": "abaa2bac3266ab70",
+                "format": "BC6H_UF16"
+            },
+            "36460bf8": {
+                "dhash": "8fe7b0aa68e9cd8b",
+                "format": "BC6H_UF16"
+            },
+            "ffa4714b": {
+                "dhash": "9356d26d5d1ebbda",
+                "format": "BC7_UNORM_SRGB"
+            },
+            "8e86ef05": {
+                "dhash": "9ad4ebaaa356ba8a",
+                "format": "BC6H_UF16"
+            },
+            "4e7b57af": {
+                "dhash": "62680c0203010100",
+                "format": "BC6H_UF16"
+            }
+        }
+    },
+    {
+        "component_name": "Eyebrows",
+        "root_vs": "9684c4091fc9e35a",
+        "draw_vb": "fecc9606",
+        "position_vb": "11ae42c6",
+        "blend_vb": "7ec67741",
+        "texcoord_vb": "1752643e",
+        "ib": "38fcb4f0",
+        "object_indexes": [
+            0
+        ],
+        "object_index_counts": [
+            282
+        ],
+        "object_classifications": [
+            "A"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "41a54948"
+                ]
+            ]
+        ],
+        "textures": {
+            "41a54948": {
+                "dhash": "e0b2b2b2e8f0ea89",
+                "format": "BC7_UNORM_SRGB"
+            }
+        }
+    },
+    {
+        "component_name": "Face",
+        "root_vs": "e8425f64cfb887cd",
+        "draw_vb": "3260bf5f",
+        "position_vb": "857a92bb",
+        "blend_vb": "890104ce",
+        "texcoord_vb": "75560053",
+        "ib": "89e46f60",
+        "object_indexes": [
+            0,
+            7392,
+            10848
+        ],
+        "object_index_counts": [
+            7392,
+            3456,
+            1428
+        ],
+        "object_classifications": [
+            "A",
+            "B",
+            "C"
+        ],
+        "texture_hashes": [
+            [
+                [
+                    "Diffuse",
+                    ".dds",
+                    "41a54948"
+                ]
+            ],
+            [],
+            []
+        ],
+        "textures": {
+            "41a54948": {
+                "dhash": "e0b2b2b2e8f0ea89",
+                "format": "BC7_UNORM_SRGB"
+            }
+        }
+    }
+]
