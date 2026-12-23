@@ -4,7 +4,7 @@
         "root_vs": "e8425f64cfb887cd",
         "draw_vb": "11fbb629",
         "position_vb": "d26c106c",
-        "blend_vb": "cbccb5ba",
+        "blend_vb": "5efba8f8",
         "texcoord_vb": "ef3b8813",
         "ib": "e12e13f8",
         "object_indexes": [
@@ -388,7 +388,7 @@
         "component_name": "Eyebrows",
         "root_vs": "9684c4091fc9e35a",
         "draw_vb": "e2c8decf",
-        "position_vb": "d8da4d88",
+        "position_vb": "52587c5e",
         "blend_vb": "611f1c52",
         "texcoord_vb": "de79fec9",
         "ib": "e9ec2588",
